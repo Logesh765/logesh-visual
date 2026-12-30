@@ -587,6 +587,7 @@ function renderReels() {
           alt="${reel.title}"
           class="reel-card__poster${isWide ? ' reel-card__poster--contain' : ''}"
           loading="lazy"
+          decoding="async"
         />
         <div class="reel-card__scrim" aria-hidden="true"></div>
         <div class="reel-card__top">
@@ -643,6 +644,7 @@ function applyFilter(filterKey) {
       card.dataset.tier === filterKey ||
       card.dataset.category === filterKey;
     card.classList.toggle('is-hidden', !show);
+    if (show) card.classList.add('is-visible');
   });
 }
 
@@ -1093,7 +1095,10 @@ modalBookBtn.addEventListener('click', () => {
 
 document.addEventListener('keydown', (e) => {
   if (modal.hidden) return;
-  if (e.key === 'Escape') {
+  const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
+  const isFormField = tag === 'input' || tag === 'textarea' || tag === 'select';
+  if (e.key === 'Escape' || (e.key === 'Backspace' && !isFormField)) {
+    e.preventDefault();
     closeModal();
   } else if (e.key === ' ' && document.activeElement !== modalVideo) {
     e.preventDefault();
@@ -1291,6 +1296,39 @@ function initNleTimeline() {
    12. Scroll Reveals & Initialization
    -------------------------------------------------------------------------- */
 function initReveals() {
+  // Stagger individual items inside grids/lists so elements animate in one by one
+  const staggerGroups = [
+    { selector: '.hero__copy > .reveal', step: 85, max: 420 },
+    { selector: '.pricing-grid .price-card', step: 110, max: 330 },
+    { selector: '.specialty-strip .specialty-card', step: 120, max: 240 },
+    { selector: '.addons-strip .addon-item', step: 75, max: 300 },
+    { selector: '.services-workflow .wf-card', step: 90, max: 540 },
+    { selector: '.anatomy-segments .segment', step: 75, max: 375 },
+    { selector: '.why-grid li', step: 65, max: 455 },
+    { selector: '.contact-rows .contact-row', step: 90, max: 270 },
+    { selector: '.tool-list span', step: 80, max: 240 }
+  ];
+
+  staggerGroups.forEach(({ selector, step, max }) => {
+    const items = document.querySelectorAll(selector);
+    if (!items.length) return;
+    // Remove container-level .reveal so children reveal one by one instead of all together
+    const parent = items[0].closest('.pricing-grid, .specialty-strip, .addons-strip, .services-workflow, .why-grid');
+    if (parent && parent.classList.contains('reveal')) {
+      parent.classList.remove('reveal');
+      parent.classList.add('is-visible');
+    }
+    items.forEach((item, i) => {
+      item.classList.add('reveal');
+      item.style.setProperty('--stagger', `${Math.min(i * step, max)}ms`);
+    });
+  });
+
+  // Also ensure why-block wrapper doesn't hide staggered li items
+  document.querySelectorAll('.why-block.reveal').forEach((el) => {
+    el.classList.remove('reveal');
+  });
+
   const els = document.querySelectorAll('.reveal');
   if (reducedMotion || !('IntersectionObserver' in window)) {
     els.forEach((el) => el.classList.add('is-visible'));
@@ -1300,12 +1338,18 @@ function initReveals() {
     (entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          io.unobserve(entry.target);
+          const target = entry.target;
+          target.classList.add('is-visible');
+          io.unobserve(target);
+          // Clear stagger delay after entrance so hover interactions feel instant
+          const delayMs = parseFloat(target.style.getPropertyValue('--stagger')) || 0;
+          setTimeout(() => {
+            target.style.removeProperty('--stagger');
+          }, delayMs + 800);
         }
       });
     },
-    { threshold: 0.08, rootMargin: '0px 0px -32px 0px' }
+    { threshold: 0.06, rootMargin: '0px 0px -24px 0px' }
   );
   els.forEach((el) => io.observe(el));
 }

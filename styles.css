@@ -2776,10 +2776,10 @@ code {
 
 .reveal {
   opacity: 0;
-  transform: translateY(26px) scale(0.985);
+  transform: translateY(28px) scale(0.975);
   transition:
-    opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1),
-    transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+    opacity 0.72s cubic-bezier(0.16, 1, 0.3, 1) var(--stagger, 0ms),
+    transform 0.72s cubic-bezier(0.16, 1, 0.3, 1) var(--stagger, 0ms);
   will-change: opacity, transform;
 }
 
@@ -2832,6 +2832,48 @@ code {
   background: var(--bg-92);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
+}
+
+.modal-back-btn {
+  position: fixed;
+  top: clamp(0.75rem, 2.2vw, 1.35rem);
+  left: clamp(0.75rem, 2.2vw, 1.35rem);
+  z-index: 10;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0.95rem 0.55rem 0.72rem;
+  border-radius: 999px;
+  border: 1px solid var(--fg-36);
+  background: var(--bg-82);
+  color: var(--fg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s var(--ease);
+}
+
+.modal-back-btn svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  transition: transform 0.25s var(--ease);
+}
+
+.modal-back-btn:hover {
+  background: var(--fg);
+  color: var(--bg);
+  border-color: var(--fg);
+  transform: translateX(-2px);
+}
+
+.modal-back-btn:hover svg {
+  transform: translateX(-2px);
 }
 
 .modal__dialog {
@@ -3677,10 +3719,16 @@ code {
     display: flex;
   }
 
+  .modal {
+    align-items: flex-start;
+    padding-top: 3.9rem;
+    padding-bottom: 1.25rem;
+  }
+
   .modal__dialog {
     grid-template-columns: 1fr;
     width: min(100%, 440px);
-    max-height: 92dvh;
+    max-height: calc(100dvh - 5rem);
   }
 
   .modal__player-col {

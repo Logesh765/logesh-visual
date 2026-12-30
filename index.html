@@ -1179,6 +1179,21 @@
   >
     <div class="modal__backdrop" data-close-modal></div>
 
+    <button
+      type="button"
+      class="modal-back-btn"
+      id="modal-back-btn"
+      data-close-modal
+      aria-label="Back to portfolio"
+      title="Back (Esc / Backspace)"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+        <path d="M21 6H9.5a2 2 0 00-1.5.68L3 12l5 5.32A2 2 0 009.5 18H21a1 1 0 001-1V7a1 1 0 00-1-1z" stroke-linejoin="round" />
+        <path d="M16 10l-4 4m0-4l4 4" stroke-linecap="round" />
+      </svg>
+      <span>Back</span>
+    </button>
+
     <div class="modal__dialog">
       <div class="modal__player-col">
         <div class="modal-player" id="modal-player">
@@ -1286,6 +1301,7 @@
           <dl class="modal-specs" id="modal-specs"></dl>
 
           <div class="modal-keys" aria-hidden="true">
+            <span><kbd>BACK</kbd> Return</span>
             <span><kbd>SPACE</kbd> Play</span>
             <span><kbd>&larr;</kbd> <kbd>&rarr;</kbd> Switch</span>
             <span><kbd>ESC</kbd> Close</span>
