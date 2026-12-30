@@ -1,0 +1,1249 @@
+/* ==========================================================================
+   Logesh S M — Video Editor | Motion Graphics Artist | Creative Content Partner
+   Real 18 Videos from D:\FINAL DV EXPORT\MY WORKS + Basic / Gold / Premium Pricing
+   Strict Two-Color UI Palette (#0A0A0A & #F4F4F0)
+   ========================================================================== */
+
+'use strict';
+
+/* --------------------------------------------------------------------------
+   1. ALL 18 REAL VIDEOS (Mapped from D:\FINAL DV EXPORT\MY WORKS)
+   - `driveId`: Optional Google Drive File ID so videos play live via Drive
+     embed anywhere online (e.g. '1AbCdEf...' from drive.google.com/file/d/<ID>/view)
+   - `driveUrl`: Opens the individual video or your Drive folder if clicked
+   -------------------------------------------------------------------------- */
+const DRIVE_FOLDER_URL =
+  'https://drive.google.com/drive/folders/1kK0FWaV7ML2UnjaVqGfqPJswykhl6Tq-';
+
+const REELS = [
+  /* ── MOTION GRAPHICS (New Volume E:\ — ONLY 001 & 002) ── */
+  {
+    id: 'motion-01',
+    index: '01',
+    title: 'Motion Breakdown — 001',
+    tier: 'premium',
+    tierLabel: 'MOTION',
+    price: '₹1,500',
+    category: 'motion',
+    categoryLabel: 'Before & After Motion',
+    duration: '00:08',
+    resolution: '1080×1920',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/motion-001.jpg',
+    videoUrl: '/videos-e/001.mp4',
+    role: 'Motion Graphics · Resolve Breakdown',
+    software: 'DaVinci Resolve · After Effects',
+    description:
+      'High-impact before-and-after motion graphics reel pairing animated waveform cues with crisp visual reveal framing.'
+  },
+  {
+    id: 'motion-02',
+    index: '02',
+    title: 'UI & App Motion — 002',
+    tier: 'premium',
+    tierLabel: 'MOTION',
+    price: '₹1,500',
+    category: 'motion',
+    categoryLabel: 'UI Motion Design',
+    duration: '00:41',
+    resolution: '1080×1920',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/motion-002.jpg',
+    videoUrl: '/videos-e/002.mp4',
+    role: 'UI Animation · Kinetic Graphics',
+    software: 'DaVinci Resolve · After Effects',
+    description:
+      'Clean UI & app-screen motion graphics showcase transforming audio narration into interactive mobile animations.'
+  },
+
+  /* ── BASIC TIER (600 folder — 3 videos) ── */
+  {
+    id: 'vid-01',
+    index: '03',
+    title: 'Alcohol Awareness Reel',
+    tier: 'basic',
+    tierLabel: 'BASIC',
+    price: '₹600',
+    category: 'reels',
+    categoryLabel: 'Awareness Reel',
+    duration: '00:56',
+    resolution: '1080×1920',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/vid-01.jpg',
+    videoUrl: '/videos/600/Alcohol.mp4',
+    role: 'Clean Cuts · Split Reference',
+    software: 'DaVinci Resolve',
+    description:
+      'Educational healthcare reel pairing clear doctor narration with a top-half movie reference clip, clean statutory overlay, and tight speech pacing.'
+  },
+  {
+    id: 'vid-02',
+    index: '04',
+    title: 'This or That — Dental Q&A',
+    tier: 'basic',
+    tierLabel: 'BASIC',
+    price: '₹600',
+    category: 'reels',
+    categoryLabel: 'Creator Q&A',
+    duration: '00:31',
+    resolution: '1080×1920',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/vid-02.jpg',
+    videoUrl: '/videos/600/this%20or%20that%2002.mp4',
+    role: 'Trimming · Center Captions',
+    software: 'DaVinci Resolve',
+    description:
+      'Fast-paced rapid-fire Q&A reel edited for medical clinic branding with clean center captions and natural conversational rhythm.'
+  },
+  {
+    id: 'vid-03',
+    index: '05',
+    title: 'Tooth Pain Explained',
+    tier: 'basic',
+    tierLabel: 'BASIC',
+    price: '₹600',
+    category: 'editing',
+    categoryLabel: 'Healthcare Edit',
+    duration: '00:36',
+    resolution: '1080×1920',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/vid-03.jpg',
+    videoUrl: '/videos/600/TOOTH%20PAIN%20FILE(NEW).mp4',
+    role: 'Clean Edit · Audio Sync',
+    software: 'DaVinci Resolve',
+    description:
+      'Crisp short-form dental awareness edit cutting straight to expressive hooks, clear audio leveling, and easy mobile readability.'
+  },
+
+  /* ── GOLD TIER (700 folder — 8 videos) ── */
+  {
+    id: 'vid-04',
+    index: '06',
+    title: 'Studio Podcast Story (4K)',
+    tier: 'gold',
+    tierLabel: 'GOLD',
+    price: '₹900',
+    category: 'reels',
+    categoryLabel: '4K Vertical',
+    duration: '00:43',
+    resolution: '2160×3840',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/vid-04.jpg',
+    videoUrl: '/videos/700/BROWN%20FILE.mp4',
+    role: '4K Edit · Color Balance · SFX',
+    software: 'DaVinci Resolve',
+    description:
+      'Crisp 4K vertical storytelling cut graded with warm studio skin tones, clean framing, and retention-driven pacing.'
+  },
+  {
+    id: 'vid-05',
+    index: '07',
+    title: 'Clinic Revenue Breakdown',
+    tier: 'gold',
+    tierLabel: 'GOLD',
+    price: '₹900',
+    category: 'commercial',
+    categoryLabel: 'Brand Explainer',
+    duration: '00:50',
+    resolution: '1080×1920',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/vid-05.jpg',
+    videoUrl: '/videos/700/clinic-file.mp4',
+    role: 'Graphic Stack · Captions · SFX',
+    software: 'After Effects · Resolve',
+    description:
+      'Clinic finance reel visualizing Collection, Revenue, and Profit with stacked graphic cards, punchy pops, and clear visual hierarchy.'
+  },
+  {
+    id: 'vid-06',
+    index: '08',
+    title: 'Building an Authentic Burger Shop',
+    tier: 'gold',
+    tierLabel: 'GOLD',
+    price: '₹900',
+    category: 'commercial',
+    categoryLabel: 'Brand Story',
+    duration: '00:48',
+    resolution: '2880×2160',
+    ratio: '4:3',
+    thumb: 'assets/thumbs/vid-06.jpg',
+    videoUrl: '/videos/700/file.mp4',
+    role: 'Story Edit · UI Search Cards',
+    software: 'After Effects · Resolve',
+    description:
+      'Food-brand storytelling piece featuring custom search-bar motion graphics, split poster cards, and crisp rhythmic sound cues.'
+  },
+  {
+    id: 'vid-07',
+    index: '09',
+    title: 'AI Jobs Takeover — IIT Patna',
+    tier: 'gold',
+    tierLabel: 'GOLD',
+    price: '₹900',
+    category: 'reels',
+    categoryLabel: 'Tech Explainer',
+    duration: '01:16',
+    resolution: '1080×1920',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/vid-07.jpg',
+    videoUrl: '/videos/700/IIT%20PATNA.mp4',
+    role: 'Kinetic Type · Icons · SFX',
+    software: 'After Effects · Resolve',
+    description:
+      'Tech career reel mixing animated line graphs, custom AI chip iconography, bold highlighted typography, and crisp SFX timing.'
+  },
+  {
+    id: 'vid-08',
+    index: '10',
+    title: '4 Things Breakdown Reel',
+    tier: 'gold',
+    tierLabel: 'GOLD',
+    price: '₹900',
+    category: 'reels',
+    categoryLabel: 'Creator Breakdown',
+    duration: '01:05',
+    resolution: '1080×1920',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/vid-08.jpg',
+    videoUrl: '/videos/700/LORRY.mp4',
+    role: 'Motion Callouts · Sound · Grade',
+    software: 'After Effects · Resolve',
+    description:
+      'Dark-studio talking-head reel enhanced with glowing numbered arc animations, punchy sound hits, and sharp editorial pacing.'
+  },
+  {
+    id: 'vid-09',
+    index: '11',
+    title: 'Ramraj Dhoti Campaign',
+    tier: 'gold',
+    tierLabel: 'GOLD',
+    price: '₹900',
+    category: 'commercial',
+    categoryLabel: 'Lifestyle Brand',
+    duration: '01:28',
+    resolution: '1080×1920',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/vid-09.jpg',
+    videoUrl: '/videos/700/RAMRAJ.mp4',
+    role: 'Commercial Edit · Natural Grade',
+    software: 'DaVinci Resolve',
+    description:
+      'Outdoor lifestyle apparel reel featuring clean minimal title placement, smooth pacing, and balanced daylight color polish.'
+  },
+  {
+    id: 'vid-10',
+    index: '12',
+    title: '5 Years of FX120 — Hype Edit',
+    tier: 'gold',
+    tierLabel: 'GOLD',
+    price: '₹900',
+    category: 'editing',
+    categoryLabel: 'Milestone Montage',
+    duration: '00:18',
+    resolution: '1080×1920',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/vid-10.jpg',
+    videoUrl: '/videos/700/THARUN%20BRO%20001.mp4',
+    role: 'Montage · Glow FX · Beat Sync',
+    software: 'After Effects · Resolve',
+    description:
+      'High-energy 18-second anniversary hype reel built from layered archive collages, glowing title reveals, and fast beat-locked transitions.'
+  },
+  {
+    id: 'vid-11',
+    index: '13',
+    title: 'YourDentalCEO — NMC Guidelines',
+    tier: 'gold',
+    tierLabel: 'GOLD',
+    price: '₹900',
+    category: 'reels',
+    categoryLabel: 'UI Card Edit',
+    duration: '00:35',
+    resolution: '1080×1920',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/vid-11.jpg',
+    videoUrl: '/videos/700/YDC_NMC_V04.mp4',
+    role: 'UI Framing · Search Hook',
+    software: 'After Effects · Photoshop',
+    description:
+      'Clean branded Instagram post frame with an animated search-bar hook designed to boost saves and authority for healthcare leadership.'
+  },
+
+  /* ── PREMIUM TIER (900 folder — 7 videos) ── */
+  {
+    id: 'vid-12',
+    index: '14',
+    title: 'Let Me Explain — Recipe Cut',
+    tier: 'premium',
+    tierLabel: 'PREMIUM',
+    price: '₹1,500',
+    category: 'editing',
+    categoryLabel: 'Creator Feature',
+    duration: '01:25',
+    resolution: '1080×1920',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/vid-12.jpg',
+    videoUrl: '/videos/900/banana%20file%20new%20updated.mp4',
+    role: 'Full Story Edit · Foley · Grade',
+    software: 'DaVinci Resolve · After Effects',
+    description:
+      'High-retention food storytelling edit blending comedic jump timing, crisp kitchen sound design, custom overlays, and vivid color polish.'
+  },
+  {
+    id: 'vid-13',
+    index: '15',
+    title: 'Brototype — Matplotlib Python',
+    tier: 'premium',
+    tierLabel: 'PREMIUM',
+    price: '₹1,500',
+    category: 'reels',
+    categoryLabel: 'EdTech Reel',
+    duration: '01:45',
+    resolution: '1080×1920',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/vid-13.jpg',
+    videoUrl: '/videos/900/BROTO%20FILE.mp4',
+    role: 'Custom Motion · Masking · SFX',
+    software: 'After Effects · Resolve',
+    description:
+      'Premium EdTech explainer with subject text masking, custom animated chart elements, crisp subtitles, and immersive audio pacing.'
+  },
+  {
+    id: 'vid-14',
+    index: '16',
+    title: 'Camera & Creator Breakdown',
+    tier: 'premium',
+    tierLabel: 'PREMIUM',
+    price: '₹1,500',
+    category: 'reels',
+    categoryLabel: 'Creator Story',
+    duration: '01:22',
+    resolution: '1080×1920',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/vid-14.jpg',
+    videoUrl: '/videos/900/GANESH.mp4',
+    role: 'Custom UI · Grading · Mix',
+    software: 'After Effects · Resolve · PS',
+    description:
+      'Creator storytelling reel anchored by custom interactive toolbar motion graphics, smooth gradient masks, and studio-grade audio polish.'
+  },
+  {
+    id: 'vid-15',
+    index: '17',
+    title: 'Decoding Pattassu List — Ep 1',
+    tier: 'premium',
+    tierLabel: 'PREMIUM',
+    price: '₹1,500',
+    category: 'commercial',
+    categoryLabel: 'Series Brand',
+    duration: '01:22',
+    resolution: '1080×1920',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/vid-15.jpg',
+    videoUrl: '/videos/900/INVESTMENT.mp4',
+    role: 'Episode Design · Sound · Grade',
+    software: 'DaVinci Resolve · After Effects',
+    description:
+      'Cinematic series premiere edit featuring stylized episode titling, dramatic studio contrast, layered risers, and binge-worthy pacing.'
+  },
+  {
+    id: 'vid-16',
+    index: '18',
+    title: 'Zinema Music — Experiment Cut',
+    tier: 'premium',
+    tierLabel: 'PREMIUM',
+    price: '₹1,500',
+    category: 'editing',
+    categoryLabel: 'Music Commentary',
+    duration: '00:50',
+    resolution: '1080×1920',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/vid-16.jpg',
+    videoUrl: '/videos/900/MUSIC.mp4',
+    role: 'Depth Type · Sound · Grade',
+    software: 'DaVinci Resolve · After Effects',
+    description:
+      'Atmospheric music commentary reel pairing warm theatrical lighting, multi-depth title typography, and expressive audio transitions.'
+  },
+  {
+    id: 'vid-17',
+    index: '19',
+    title: 'Claude AI — Brand Launch Ad',
+    tier: 'premium',
+    tierLabel: 'PREMIUM',
+    price: '₹1,500',
+    category: 'commercial',
+    categoryLabel: 'SaaS Brand Ad',
+    duration: '00:29',
+    resolution: '1080×1920',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/vid-17.jpg',
+    videoUrl: '/videos/900/RICO%20OUT.mp4',
+    role: 'Pure Motion Graphics · SFX',
+    software: 'Adobe After Effects',
+    description:
+      'Clean vector brand-ad showcase built around smooth kinetic typing, iconic radial shapes, and crisp micro-interaction sound design.'
+  },
+  {
+    id: 'vid-18',
+    index: '20',
+    title: 'Cinema Breakdown — 16:9 Feature',
+    tier: 'premium',
+    tierLabel: 'PREMIUM',
+    price: '₹1,500',
+    category: 'editing',
+    categoryLabel: 'Widescreen Edit',
+    duration: '01:05',
+    resolution: '1920×1080',
+    ratio: '16:9',
+    thumb: 'assets/thumbs/vid-18.jpg',
+    videoUrl: '/videos/900/STB%2003.mp4',
+    role: 'Long-Form Edit · Graphic Badges',
+    software: 'DaVinci Resolve · After Effects',
+    description:
+      'Widescreen YouTube/cinema commentary cut blending poster-wall set aesthetics with framed kinetic callout badges and tight narrative flow.'
+  }
+];
+
+/* Real Project Frames for Before & After Editing Lab */
+const LAB_FRAMES = {
+  podcast: {
+    src: 'assets/thumbs/vid-04.jpg',
+    project: 'Studio Podcast Story (4K)',
+    range: 'DaVinci Resolve Pipeline',
+    res: '2160 × 3840 · 9:16',
+    tier: 'Gold Package (₹800)'
+  },
+  ramraj: {
+    src: 'assets/thumbs/vid-09.jpg',
+    project: 'Ramraj Dhoti Campaign',
+    range: 'Daylight Contrast Balance',
+    res: '1080 × 1920 · 9:16',
+    tier: 'Gold Package (₹800)'
+  },
+  pattassu: {
+    src: 'assets/thumbs/vid-15.jpg',
+    project: 'Decoding Pattassu List — Ep 1',
+    range: 'Cinematic Studio Grade',
+    res: '1080 × 1920 · 9:16',
+    tier: 'Premium Package (₹1,200)'
+  },
+  music: {
+    src: 'assets/thumbs/vid-16.jpg',
+    project: 'Zinema Music — Experiment Cut',
+    range: 'Moody Theatrical Print',
+    res: '1080 × 1920 · 9:16',
+    tier: 'Premium Package (₹1,200)'
+  }
+};
+
+/* Interactive 5-Step Creative Process */
+const PROCESS_PHASES = {
+  discover: {
+    index: '01 / DISCOVER',
+    title: 'Understanding your brand, audience, goals, and creative vision.',
+    desc:
+      'Every project begins with clarity — aligning on what story you want to tell, who needs to watch it, and the exact outcome you are aiming for.',
+    tags: ['Brand Alignment', 'Audience Clarity', 'Creative Goals']
+  },
+  conceptualize: {
+    index: '02 / CONCEPTUALIZE',
+    title: 'Developing ideas, visual concepts, and storytelling approaches.',
+    desc:
+      'Shaping hooks, pacing references, visual direction, and structural flow before a single timeline cut is locked.',
+    tags: ['Visual Concepts', 'Story Structure', 'Reference Direction']
+  },
+  create: {
+    index: '03 / CREATE',
+    title: 'Bringing the concept to life through editing, animation, and sound design.',
+    desc:
+      'Combining sharp video editing, kinetic motion graphics, layered sound effects, and balanced music inside DaVinci Resolve and After Effects.',
+    tags: ['Video Editing', 'Motion Graphics', 'Sound Design']
+  },
+  refine: {
+    index: '04 / REFINE',
+    title: 'Perfecting every detail to ensure quality, consistency, and visual impact.',
+    desc:
+      'Dialing in timing trims, typography alignment, platform safe zones, color contrast, and audio transitions frame by frame.',
+    tags: ['Color Polish', 'Safe-Zone Check', 'Frame-Level Detail']
+  },
+  deliver: {
+    index: '05 / DELIVER',
+    title: 'Delivering polished, professional, and platform-ready content.',
+    desc:
+      'Exported specifically for Instagram Reels, YouTube Shorts, ads, or web showcases so your visual story looks crisp everywhere it lands.',
+    tags: ['Platform Ready', 'Crisp Exports', 'Consistent Quality']
+  }
+};
+
+/* --------------------------------------------------------------------------
+   2. Render All 18 Real Video Cards
+   -------------------------------------------------------------------------- */
+const reelsGrid = document.getElementById('reels-grid');
+
+function renderReels() {
+  reelsGrid.innerHTML = '';
+
+  REELS.forEach((reel, idx) => {
+    const card = document.createElement('button');
+    card.type = 'button';
+    card.className = 'reel-card reveal';
+    card.style.setProperty('--stagger', `${(idx % 4) * 65}ms`);
+    card.dataset.tier = reel.tier;
+    card.dataset.category = reel.category;
+    card.dataset.reelId = reel.id;
+    card.dataset.cursor = 'PLAY';
+    card.setAttribute('aria-label', `Play ${reel.title} (${reel.tierLabel}, ${reel.duration})`);
+
+    card.innerHTML = `
+      <div class="reel-card__frame">
+        <img
+          src="${reel.thumb}"
+          alt="${reel.title}"
+          class="reel-card__poster"
+          loading="lazy"
+        />
+        <div class="reel-card__scrim" aria-hidden="true"></div>
+        <div class="reel-card__top">
+          <span class="reel-card__tier">${reel.tierLabel}</span>
+          <span class="reel-card__dur">${reel.duration}</span>
+        </div>
+        <div class="reel-card__center" aria-hidden="true">
+          <span class="play-ring">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M8 5.14v14l11-7-11-7z" />
+            </svg>
+          </span>
+        </div>
+        <div class="reel-card__overlay-bottom">
+          <span class="reel-card__metric">${reel.categoryLabel} &middot; ${reel.price}</span>
+          <span class="reel-card__title">${reel.title}</span>
+        </div>
+      </div>
+      <div class="reel-card__meta-row">
+        <span>${reel.resolution}</span>
+        <span>${reel.ratio}</span>
+      </div>
+    `;
+
+    card.addEventListener('click', () => openModal(reel.id));
+    reelsGrid.appendChild(card);
+  });
+}
+
+/* --------------------------------------------------------------------------
+   3. Sliding Pill Filter (Tier & Category) + View Toggle
+   -------------------------------------------------------------------------- */
+const filterTabs = Array.from(document.querySelectorAll('.filter-tab'));
+const filterIndicator = document.getElementById('filter-indicator');
+
+function moveFilterIndicator(activeBtn) {
+  if (!activeBtn || !filterIndicator) return;
+  filterIndicator.style.width = `${activeBtn.offsetWidth}px`;
+  filterIndicator.style.transform = `translateX(${activeBtn.offsetLeft - 4}px)`;
+}
+
+function applyFilter(filterKey) {
+  const targetBtn = filterTabs.find((t) => t.dataset.filter === filterKey) || filterTabs[0];
+  filterTabs.forEach((t) => {
+    const isMatch = t === targetBtn;
+    t.classList.toggle('is-active', isMatch);
+    t.setAttribute('aria-selected', String(isMatch));
+  });
+  moveFilterIndicator(targetBtn);
+
+  document.querySelectorAll('.reel-card').forEach((card) => {
+    const show =
+      filterKey === 'all' ||
+      card.dataset.tier === filterKey ||
+      card.dataset.category === filterKey;
+    card.classList.toggle('is-hidden', !show);
+  });
+}
+
+filterTabs.forEach((btn) => {
+  btn.addEventListener('click', () => applyFilter(btn.dataset.filter));
+});
+
+window.addEventListener('resize', () => {
+  moveFilterIndicator(document.querySelector('.filter-tab.is-active'));
+});
+
+const viewButtons = document.querySelectorAll('.view-btn');
+viewButtons.forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const mode = btn.dataset.view;
+    viewButtons.forEach((b) => {
+      const active = b === btn;
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-pressed', String(active));
+    });
+    reelsGrid.classList.toggle('is-strip', mode === 'strip');
+  });
+});
+
+/* Pricing "View Samples" jump links */
+document.querySelectorAll('[data-jump-filter]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    applyFilter(btn.dataset.jumpFilter);
+    document.getElementById('works').scrollIntoView({ behavior: 'smooth' });
+  });
+});
+
+/* --------------------------------------------------------------------------
+   4. Pricing Billing Toggle (Per Reel vs Monthly Pack) & Direct Booking
+   -------------------------------------------------------------------------- */
+const billingButtons = document.querySelectorAll('.billing-btn');
+billingButtons.forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const mode = btn.dataset.billing;
+    billingButtons.forEach((b) => {
+      const active = b === btn;
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-selected', String(active));
+    });
+
+    document.querySelectorAll('.price-amount, .price-unit, .price-range').forEach((el) => {
+      const val = el.dataset[mode];
+      if (val) el.textContent = val;
+    });
+  });
+});
+
+function openWhatsAppForTier(label) {
+  const msg = `Hi Logesh S M,\n\nI'm interested in the ${label}. Let's discuss my video project!`;
+  window.open(`https://wa.me/918643834577?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+  showToast('WHATSAPP READY');
+}
+
+document.querySelectorAll('[data-book-tier]').forEach((btn) => {
+  btn.addEventListener('click', () => openWhatsAppForTier(btn.dataset.bookTier));
+});
+
+/* --------------------------------------------------------------------------
+   5. Live Studio Timecode (60 FPS) & Scroll Progress Header
+   -------------------------------------------------------------------------- */
+const liveTcEl = document.getElementById('live-timecode');
+const headerEl = document.getElementById('site-header');
+const scrollProgressEl = document.getElementById('scroll-progress');
+
+function pad(n) {
+  return String(n).padStart(2, '0');
+}
+
+function updateLiveTimecode() {
+  if (!liveTcEl) return;
+  const now = new Date();
+  liveTcEl.textContent = `${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}:${pad(Math.floor((now.getMilliseconds() / 1000) * 60))}`;
+}
+
+setInterval(updateLiveTimecode, 42);
+updateLiveTimecode();
+
+function updateHeaderOnScroll() {
+  const y = window.scrollY;
+  headerEl.classList.toggle('is-scrolled', y > 24);
+  const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = maxScroll > 0 ? Math.min(100, (y / maxScroll) * 100) : 0;
+  if (scrollProgressEl) scrollProgressEl.style.width = `${pct}%`;
+}
+
+window.addEventListener('scroll', updateHeaderOnScroll, { passive: true });
+updateHeaderOnScroll();
+
+/* Mobile Menu */
+const menuToggle = document.getElementById('menu-toggle');
+const siteNav = document.getElementById('site-nav');
+
+menuToggle.addEventListener('click', () => {
+  const isOpen = siteNav.classList.toggle('is-open');
+  menuToggle.classList.toggle('is-open', isOpen);
+  menuToggle.setAttribute('aria-expanded', String(isOpen));
+});
+
+siteNav.querySelectorAll('a').forEach((link) => {
+  link.addEventListener('click', () => {
+    siteNav.classList.remove('is-open');
+    menuToggle.classList.remove('is-open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+  });
+});
+
+/* --------------------------------------------------------------------------
+   6. Subtle 3D Tilt on Featured 9:16 Hero Stage & Custom Video Cursor
+   -------------------------------------------------------------------------- */
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const heroTilt = document.getElementById('hero-tilt');
+if (heroTilt && window.matchMedia('(hover: hover) and (pointer: fine)').matches && !reducedMotion) {
+  heroTilt.addEventListener('mousemove', (e) => {
+    const r = heroTilt.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5;
+    const y = (e.clientY - r.top) / r.height - 0.5;
+    heroTilt.style.transform = `perspective(1000px) rotateY(${x * 8}deg) rotateX(${-y * 6}deg)`;
+  });
+  heroTilt.addEventListener('mouseleave', () => {
+    heroTilt.style.transform = 'perspective(1000px) rotateY(0deg) rotateX(0deg)';
+  });
+}
+
+const reelCursor = document.getElementById('reel-cursor');
+const reelCursorLabel = document.getElementById('reel-cursor-label');
+if (reelCursor && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+  let cx = 0;
+  let cy = 0;
+  let tx = 0;
+  let ty = 0;
+
+  document.addEventListener('mousemove', (e) => {
+    tx = e.clientX;
+    ty = e.clientY;
+    const target = e.target.closest('[data-cursor]');
+    if (target) {
+      reelCursorLabel.textContent = target.dataset.cursor || 'PLAY';
+      reelCursor.classList.add('is-visible');
+    } else {
+      reelCursor.classList.remove('is-visible');
+    }
+  });
+
+  const followCursor = () => {
+    cx += (tx - cx) * 0.22;
+    cy += (ty - cy) * 0.22;
+    reelCursor.style.left = `${cx}px`;
+    reelCursor.style.top = `${cy}px`;
+    requestAnimationFrame(followCursor);
+  };
+  followCursor();
+}
+
+/* --------------------------------------------------------------------------
+   7. Before & After Editing Lab (Real Project Frames)
+   -------------------------------------------------------------------------- */
+const compareReel = document.getElementById('compare-reel');
+const compareBefore = document.getElementById('compare-before');
+const compareHandle = document.getElementById('compare-handle');
+const safeOverlay = document.getElementById('ig-safe-overlay');
+const safeToggleBtn = document.getElementById('safe-zone-toggle');
+const labImgAfter = document.getElementById('lab-img-after');
+const labImgBefore = document.getElementById('lab-img-before');
+
+let wipePct = 50;
+let isDraggingWipe = false;
+
+function setWipe(pct) {
+  wipePct = Math.max(0, Math.min(100, pct));
+  compareBefore.style.clipPath = `inset(0 ${100 - wipePct}% 0 0)`;
+  compareHandle.style.left = `${wipePct}%`;
+  compareReel.setAttribute('aria-valuenow', String(Math.round(wipePct)));
+}
+
+function updateWipeFromPointer(clientX) {
+  const rect = compareReel.getBoundingClientRect();
+  setWipe(((clientX - rect.left) / rect.width) * 100);
+}
+
+compareReel.addEventListener('pointerdown', (e) => {
+  isDraggingWipe = true;
+  compareReel.setPointerCapture(e.pointerId);
+  updateWipeFromPointer(e.clientX);
+});
+
+compareReel.addEventListener('pointermove', (e) => {
+  if (!isDraggingWipe) return;
+  updateWipeFromPointer(e.clientX);
+});
+
+compareReel.addEventListener('pointerup', () => {
+  isDraggingWipe = false;
+});
+
+compareReel.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowLeft') {
+    e.preventDefault();
+    setWipe(wipePct - 5);
+  } else if (e.key === 'ArrowRight') {
+    e.preventDefault();
+    setWipe(wipePct + 5);
+  }
+});
+
+safeToggleBtn.addEventListener('click', () => {
+  const next = safeToggleBtn.getAttribute('aria-pressed') !== 'true';
+  safeToggleBtn.setAttribute('aria-pressed', String(next));
+  safeOverlay.classList.toggle('is-visible', next);
+});
+
+const lookButtons = document.querySelectorAll('.look-btn');
+lookButtons.forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const frame = LAB_FRAMES[btn.dataset.look];
+    if (!frame) return;
+    lookButtons.forEach((b) => {
+      const active = b === btn;
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-selected', String(active));
+    });
+    labImgAfter.src = frame.src;
+    labImgBefore.src = frame.src;
+    document.getElementById('spec-project').textContent = frame.project;
+    document.getElementById('spec-range').textContent = frame.range;
+    document.getElementById('spec-res').textContent = frame.res;
+    document.getElementById('spec-tier').textContent = frame.tier;
+  });
+});
+
+/* --------------------------------------------------------------------------
+   8. Interactive 5-Step Creative Process Tabs
+   -------------------------------------------------------------------------- */
+const segments = document.querySelectorAll('.segment');
+segments.forEach((seg) => {
+  seg.addEventListener('click', () => {
+    const phase = PROCESS_PHASES[seg.dataset.phase];
+    if (!phase) return;
+    segments.forEach((s) => {
+      const active = s === seg;
+      s.classList.toggle('is-active', active);
+      s.setAttribute('aria-selected', String(active));
+    });
+    document.getElementById('phase-index').textContent = phase.index;
+    document.getElementById('phase-title').textContent = phase.title;
+    document.getElementById('phase-desc').textContent = phase.desc;
+    document.getElementById('phase-tags').innerHTML = phase.tags
+      .map((t) => `<span>${t}</span>`)
+      .join('');
+  });
+});
+
+/* --------------------------------------------------------------------------
+   9. Real Video Screening Room Modal
+   -------------------------------------------------------------------------- */
+const modal = document.getElementById('reel-modal');
+const modalVideo = document.getElementById('modal-video');
+const modalDriveFrame = document.getElementById('modal-drive-frame');
+const modalFallback = document.getElementById('modal-fallback');
+const modalFallbackThumb = document.getElementById('modal-fallback-thumb');
+const modalFallbackDrive = document.getElementById('modal-fallback-drive');
+const modalDriveBtn = document.getElementById('modal-drive-btn');
+const modalStage = document.getElementById('modal-stage');
+const modalSafeBtn = document.getElementById('modal-safe-btn');
+const modalSafeOverlay = document.getElementById('modal-safe-overlay');
+const modalBookBtn = document.getElementById('modal-book-btn');
+
+let currentIdx = 0;
+let currentItem = REELS[0];
+let lastFocused = null;
+
+function getDirectDriveUrl(item) {
+  if (item.driveId) {
+    return `https://drive.google.com/file/d/${item.driveId}/view?usp=sharing`;
+  }
+  return item.driveUrl || DRIVE_FOLDER_URL;
+}
+
+function getLocalFileFallbackUrl(videoUrl) {
+  if (!videoUrl) return '';
+  if (videoUrl.startsWith('/videos-e/')) {
+    const rel = decodeURIComponent(videoUrl.replace('/videos-e/', ''));
+    return encodeURI(`file:///E:/${rel}`);
+  }
+  if (videoUrl.startsWith('/videos/')) {
+    const rel = decodeURIComponent(videoUrl.replace('/videos/', ''));
+    return encodeURI(`file:///D:/FINAL DV EXPORT/MY WORKS/${rel}`);
+  }
+  return '';
+}
+
+function showDriveEmbedOrFallback(item) {
+  modalVideo.pause();
+  modalVideo.hidden = true;
+  if (item.driveId) {
+    modalFallback.hidden = true;
+    modalDriveFrame.hidden = false;
+    modalDriveFrame.src = `https://drive.google.com/file/d/${item.driveId}/preview`;
+  } else {
+    modalDriveFrame.hidden = true;
+    modalDriveFrame.removeAttribute('src');
+    modalFallbackThumb.src = item.thumb;
+    modalFallbackDrive.href = getDirectDriveUrl(item);
+    modalFallback.hidden = false;
+  }
+}
+
+modalVideo.addEventListener('error', () => {
+  if (!modal.hidden && currentItem) {
+    showDriveEmbedOrFallback(currentItem);
+  }
+});
+
+function loadReelIntoModal(item) {
+  currentItem = item;
+  modalFallback.hidden = true;
+  modalDriveFrame.hidden = true;
+  modalDriveFrame.removeAttribute('src');
+
+  const driveLink = getDirectDriveUrl(item);
+  modalDriveBtn.href = driveLink;
+  modalFallbackDrive.href = driveLink;
+
+  modalStage.classList.toggle('is-landscape', item.ratio === '16:9' || item.ratio === '4:3');
+
+  document.getElementById('modal-index').textContent =
+    `WORK ${item.index} / ${pad(REELS.length)}`;
+  document.getElementById('modal-category').textContent =
+    `${item.tierLabel} · ${item.categoryLabel.toUpperCase()}`;
+  document.getElementById('modal-title').textContent = item.title;
+  document.getElementById('modal-desc').textContent = item.description;
+
+  document.getElementById('modal-specs').innerHTML = `
+    <div><dt>PACKAGE TIER</dt><dd>${item.tierLabel} (${item.price} / reel)</dd></div>
+    <div><dt>DURATION</dt><dd>${item.duration}</dd></div>
+    <div><dt>RESOLUTION</dt><dd>${item.resolution} (${item.ratio})</dd></div>
+    <div><dt>EDIT INPUTS</dt><dd>${item.role}</dd></div>
+    <div><dt>TOOLS</dt><dd>${item.software}</dd></div>
+    <div><dt>CREATOR</dt><dd>Logesh S M</dd></div>
+  `;
+
+  const isLocalServer =
+    window.location.protocol === 'http:' || window.location.protocol === 'https:';
+  const isLocalhost =
+    window.location.hostname === '127.0.0.1' || window.location.hostname === 'localhost';
+
+  // Priority:
+  // 1) Localhost range server -> instant local MP4 streaming
+  // 2) Live hosted site with driveId -> embedded Google Drive video player
+  // 3) file:/// double-click -> try direct D:\ file, auto-fallback to Drive on error
+  if (isLocalServer && !isLocalhost && item.driveId) {
+    showDriveEmbedOrFallback(item);
+    return;
+  }
+
+  modalVideo.hidden = false;
+  modalVideo.pause();
+  modalVideo.poster = item.thumb;
+  modalVideo.src =
+    window.location.protocol === 'file:'
+      ? getLocalFileFallbackUrl(item.videoUrl)
+      : item.videoUrl;
+
+  modalVideo.play().catch(() => {});
+}
+
+function openModal(id) {
+  lastFocused = document.activeElement;
+  currentIdx = Math.max(
+    0,
+    REELS.findIndex((i) => i.id === id)
+  );
+  modal.hidden = false;
+  document.body.classList.add('modal-open');
+  loadReelIntoModal(REELS[currentIdx]);
+}
+
+function closeModal() {
+  modalVideo.pause();
+  modalVideo.removeAttribute('src');
+  modalVideo.load();
+  modalDriveFrame.removeAttribute('src');
+  modalDriveFrame.hidden = true;
+  modalFallback.hidden = true;
+  modal.hidden = true;
+  document.body.classList.remove('modal-open');
+  if (lastFocused && typeof lastFocused.focus === 'function') {
+    lastFocused.focus();
+  }
+}
+
+document.querySelectorAll('[data-open-reel]').forEach((btn) => {
+  btn.addEventListener('click', () => openModal(btn.dataset.openReel));
+});
+
+document.querySelectorAll('[data-close-modal]').forEach((el) => {
+  el.addEventListener('click', closeModal);
+});
+
+document.getElementById('modal-prev').addEventListener('click', () => {
+  currentIdx = (currentIdx - 1 + REELS.length) % REELS.length;
+  loadReelIntoModal(REELS[currentIdx]);
+});
+
+document.getElementById('modal-next').addEventListener('click', () => {
+  currentIdx = (currentIdx + 1) % REELS.length;
+  loadReelIntoModal(REELS[currentIdx]);
+});
+
+modalSafeBtn.addEventListener('click', () => {
+  const next = modalSafeBtn.getAttribute('aria-pressed') !== 'true';
+  modalSafeBtn.setAttribute('aria-pressed', String(next));
+  modalSafeOverlay.classList.toggle('is-visible', next);
+});
+
+modalBookBtn.addEventListener('click', () => {
+  openWhatsAppForTier(`${currentItem.tierLabel} Package (${currentItem.price}/reel) — inspired by "${currentItem.title}"`);
+});
+
+document.addEventListener('keydown', (e) => {
+  if (modal.hidden) return;
+  if (e.key === 'Escape') {
+    closeModal();
+  } else if (e.key === ' ' && document.activeElement !== modalVideo) {
+    e.preventDefault();
+    if (modalVideo.paused) modalVideo.play().catch(() => {});
+    else modalVideo.pause();
+  } else if (e.key === 'ArrowRight') {
+    currentIdx = (currentIdx + 1) % REELS.length;
+    loadReelIntoModal(REELS[currentIdx]);
+  } else if (e.key === 'ArrowLeft') {
+    currentIdx = (currentIdx - 1 + REELS.length) % REELS.length;
+    loadReelIntoModal(REELS[currentIdx]);
+  }
+});
+
+/* --------------------------------------------------------------------------
+   10. Contact Form (WhatsApp + Email Briefs), Copy Buttons & Toast
+   -------------------------------------------------------------------------- */
+const toastEl = document.getElementById('toast');
+let toastTimer = null;
+
+function showToast(msg) {
+  toastEl.textContent = msg;
+  toastEl.classList.add('is-visible');
+  if (toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toastEl.classList.remove('is-visible'), 2600);
+}
+
+document.querySelectorAll('[data-copy]').forEach((btn) => {
+  btn.addEventListener('click', async () => {
+    const val = btn.dataset.copy;
+    try {
+      await navigator.clipboard.writeText(val);
+      showToast('COPIED TO CLIPBOARD');
+    } catch {
+      showToast(val);
+    }
+  });
+});
+
+const inquiryForm = document.getElementById('inquiry-form');
+const formStatus = document.getElementById('form-status');
+const emailBriefBtn = document.getElementById('email-brief-btn');
+const submitBriefBtn = document.getElementById('submit-brief-btn');
+const alsoWhatsappCheck = document.getElementById('also-whatsapp');
+
+function getBriefData() {
+  const name = document.getElementById('form-name').value.trim();
+  const email = document.getElementById('form-email').value.trim();
+  const phone = (document.getElementById('form-phone')?.value || '').trim();
+  const brief = document.getElementById('form-brief').value.trim();
+  const service =
+    inquiryForm.querySelector('input[name="service"]:checked')?.value || 'Gold Package (₹900/reel)';
+  return { name, email, phone, brief, service };
+}
+
+function validateBrief(data) {
+  if (!data.name || !data.email || !data.email.includes('@') || !data.brief) {
+    formStatus.textContent = 'Please add your name, valid email, and a quick project idea.';
+    return false;
+  }
+  return true;
+}
+
+function buildWhatsAppUrl(data) {
+  const phoneLine = data.phone ? `\nPhone: ${data.phone}` : '';
+  const text = `Hi Logesh S M,\n\nName: ${data.name}\nEmail: ${data.email}${phoneLine}\nPackage: ${data.service}\n\nBrief:\n${data.brief}`;
+  return `https://wa.me/918643834577?text=${encodeURIComponent(text)}`;
+}
+
+inquiryForm.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const data = getBriefData();
+  if (!validateBrief(data)) return;
+
+  const shouldOpenWa = alsoWhatsappCheck ? alsoWhatsappCheck.checked : true;
+  if (submitBriefBtn) submitBriefBtn.disabled = true;
+  formStatus.textContent = 'Sending directly to smlogesh01@gmail.com...';
+
+  let emailSent = false;
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/smlogesh01@gmail.com', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Accept: 'application/json'
+      },
+      body: JSON.stringify({
+        _subject: `New Portfolio Inquiry: ${data.service} — ${data.name}`,
+        _template: 'table',
+        _replyto: data.email,
+        Name: data.name,
+        Email: data.email,
+        Phone: data.phone || 'Not provided',
+        Package: data.service,
+        Message: data.brief
+      })
+    });
+    if (res.ok) {
+      emailSent = true;
+    }
+  } catch {
+    emailSent = false;
+  } finally {
+    if (submitBriefBtn) submitBriefBtn.disabled = false;
+  }
+
+  if (shouldOpenWa) {
+    window.open(buildWhatsAppUrl(data), '_blank', 'noopener,noreferrer');
+  }
+
+  if (emailSent) {
+    formStatus.textContent = shouldOpenWa
+      ? 'Sent directly to smlogesh01@gmail.com & WhatsApp opened!'
+      : 'Sent directly to smlogesh01@gmail.com!';
+    showToast('MESSAGE SENT TO EMAIL');
+    inquiryForm.reset();
+    if (alsoWhatsappCheck) alsoWhatsappCheck.checked = true;
+  } else if (shouldOpenWa) {
+    formStatus.textContent = 'WhatsApp opened! (If testing offline, email needs internet or Email App button.)';
+    showToast('WHATSAPP READY');
+  } else {
+    const subject = `Project Inquiry — ${data.service} (${data.name})`;
+    const body = `Hi Logesh S M,\n\nName: ${data.name}\nEmail: ${data.email}\nPhone: ${data.phone}\nPackage: ${data.service}\n\nBrief:\n${data.brief}`;
+    window.location.href = `mailto:smlogesh01@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    formStatus.textContent = 'Opening your email app to send to smlogesh01@gmail.com.';
+  }
+});
+
+emailBriefBtn.addEventListener('click', () => {
+  const data = getBriefData();
+  if (!validateBrief(data)) return;
+
+  const subject = `Project Inquiry — ${data.service} (${data.name})`;
+  const body = `Hi Logesh S M,\n\nName: ${data.name}\nEmail: ${data.email}\nPhone: ${data.phone || 'Not provided'}\nPackage: ${data.service}\n\nBrief:\n${data.brief}`;
+  window.location.href = `mailto:smlogesh01@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  formStatus.textContent = 'Opening your email app with the project brief.';
+  showToast('EMAIL DRAFT OPENED');
+});
+
+/* --------------------------------------------------------------------------
+   11. DaVinci Resolve Animated Edit Timeline
+   -------------------------------------------------------------------------- */
+function initNleTimeline() {
+  const playhead = document.getElementById('nle-playhead');
+  const tcEl = document.getElementById('nle-tc');
+  const toggleBtn = document.getElementById('nle-play-toggle');
+  const clips = Array.from(document.querySelectorAll('.nle-clip'));
+  if (!playhead || !tcEl || !toggleBtn) return;
+
+  let running = !reducedMotion;
+  let pct = 0;
+  let lastTs = performance.now();
+
+  const updateToggleLabel = () => {
+    toggleBtn.setAttribute('aria-pressed', String(running));
+    toggleBtn.textContent = running ? 'PAUSE TIMELINE' : 'PLAY TIMELINE';
+  };
+  updateToggleLabel();
+
+  toggleBtn.addEventListener('click', () => {
+    running = !running;
+    lastTs = performance.now();
+    updateToggleLabel();
+  });
+
+  function step(now) {
+    const dt = (now - lastTs) / 1000;
+    lastTs = now;
+    if (running) {
+      pct = (pct + dt * 5.2) % 100; // ~19s full loop
+    }
+    playhead.style.left = `calc(4rem + (100% - 5.25rem) * ${pct / 100})`;
+
+    const totalSec = (pct / 100) * 30;
+    const sec = Math.floor(totalSec);
+    const frames = Math.floor((totalSec - sec) * 60);
+    tcEl.textContent = `00:00:${pad(sec)}:${pad(frames)}`;
+
+    clips.forEach((clip) => {
+      const s = parseFloat(clip.dataset.start);
+      const e = parseFloat(clip.dataset.end);
+      clip.classList.toggle('is-hit', pct >= s && pct <= e);
+    });
+
+    requestAnimationFrame(step);
+  }
+
+  requestAnimationFrame(step);
+}
+
+/* --------------------------------------------------------------------------
+   12. Scroll Reveals & Initialization
+   -------------------------------------------------------------------------- */
+function initReveals() {
+  const els = document.querySelectorAll('.reveal');
+  if (reducedMotion || !('IntersectionObserver' in window)) {
+    els.forEach((el) => el.classList.add('is-visible'));
+    return;
+  }
+  const io = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.08, rootMargin: '0px 0px -32px 0px' }
+  );
+  els.forEach((el) => io.observe(el));
+}
+
+function initScrollParallax() {
+  if (reducedMotion) return;
+  const heroStage = document.querySelector('.hero__stage');
+  const nleDeck = document.querySelector('.nle-deck');
+  let ticking = false;
+
+  const update = () => {
+    ticking = false;
+    const y = window.scrollY;
+    if (heroStage && y < 900) {
+      heroStage.style.transform = `translate3d(0, ${Math.min(28, y * 0.04)}px, 0)`;
+    }
+    if (nleDeck) {
+      const rect = nleDeck.getBoundingClientRect();
+      const centerOffset = (rect.top + rect.height / 2 - window.innerHeight / 2) / window.innerHeight;
+      const clamped = Math.max(-1, Math.min(1, centerOffset));
+      nleDeck.style.transform = `translate3d(0, ${clamped * -10}px, 0)`;
+    }
+  };
+
+  window.addEventListener(
+    'scroll',
+    () => {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(update);
+      }
+    },
+    { passive: true }
+  );
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  renderReels();
+  initNleTimeline();
+  initScrollParallax();
+
+  requestAnimationFrame(() => moveFilterIndicator(document.querySelector('.filter-tab.is-active')));
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(() => {
+      moveFilterIndicator(document.querySelector('.filter-tab.is-active'));
+    });
+  }
+
+  const yearEl = document.getElementById('footer-year');
+  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+  setWipe(50);
+  initReveals();
+});
