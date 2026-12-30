@@ -74,6 +74,7 @@ const REELS = [
     thumb: 'assets/thumbs/pod-01.jpg',
     videoUrl: '/videos-e/pod%201.mp4',
     liveVideoUrl: 'assets/videos/pod-01.mp4',
+    driveId: '1V47KTI2bQg8qW1Zv5IiHxRaF44_gpFzZ',
     role: 'Multi-Layer Type · Motion · Mix',
     software: 'DaVinci Resolve · After Effects',
     description:
@@ -94,6 +95,7 @@ const REELS = [
     thumb: 'assets/thumbs/pod-02.jpg',
     videoUrl: '/videos-e/pod%202.mp4',
     liveVideoUrl: 'assets/videos/pod-02.mp4',
+    driveId: '1R3Xaz4PUXXaIxzL8_-DPhRbvpvEaikWN',
     role: 'Story Edit · Color Grade · Audio',
     software: 'DaVinci Resolve',
     description:
