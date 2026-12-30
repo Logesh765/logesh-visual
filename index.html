@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logesh S M — Video Editor | Motion Graphics Artist | Creative Content Partner</title>
+  <meta
+    name="description"
+    content="Logesh S M — Video Editor, Motion Graphics Artist &amp; Creative Content Partner based in Salem, Tamil Nadu, India. Explore 18 real projects and Basic, Gold &amp; Premium editing packages."
+  />
+  <meta name="theme-color" content="#0A0A0A" />
+
+  <!-- Editorial & Technical Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle tactile monochrome 35mm grain -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Magnetic pointer pill for reel cards (desktop only) -->
+  <div class="reel-cursor" id="reel-cursor" aria-hidden="true">
+    <span id="reel-cursor-label">PLAY</span>
+  </div>
+
+  <!-- Fixed Minimal Navigation Header -->
+  <header class="site-header" id="site-header">
+    <a href="#top" class="brand" aria-label="Logesh S M home">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__name">LOGESH S M</span>
+    </a>
+
+    <div class="header-tc" aria-label="Live editing timecode">
+      <span class="header-tc__dot" aria-hidden="true"></span>
+      <span class="header-tc__label">TC</span>
+      <span class="header-tc__value" id="live-timecode">00:00:00:00</span>
+      <span class="header-tc__sep" aria-hidden="true"></span>
+      <span class="header-tc__fps">120 FPS</span>
+    </div>
+
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+      <a href="#works" class="nav-link">Works</a>
+      <a href="#pricing" class="nav-link">Pricing</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#process" class="nav-link">Process</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#contact" class="nav-cta">Let&rsquo;s Collaborate</a>
+    </nav>
+
+    <button
+      class="menu-toggle"
+      id="menu-toggle"
+      type="button"
+      aria-label="Toggle navigation menu"
+      aria-expanded="false"
+      aria-controls="site-nav"
+    >
+      <span></span>
+      <span></span>
+    </button>
+
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Stage -->
+    <section class="hero" aria-label="Logesh S M hero showcase">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <div class="eyebrow reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>VIDEO EDITOR  </span>
+          </div>
+
+          <h1 class="hero__title reveal">
+            Turning Ideas Into<br />
+            Powerful <em>Visual Stories.</em>
+          </h1>
+
+          <p class="hero__subtitle reveal">
+            I transform creative ideas into engaging visual experiences through
+            professional video editing, motion graphics, sound design, and creative
+            storytelling. Helping brands, businesses, and creators communicate their
+            stories and stand out in the digital world.
+          </p>
+
+          <div class="hero__actions reveal">
+            <a href="#works" class="btn btn--solid">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="btn__icon" aria-hidden="true">
+                <path d="M8 5.14v14l11-7-11-7z" />
+              </svg>
+              <span>Explore My Work</span>
+            </a>
+
+            <a
+              href="https://instagram.com/logesh.visual"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--outline"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="btn__icon" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+              <span>Instagram</span>
+            </a>
+          </div>
+
+          <dl class="hero-metrics reveal" aria-label="Quick profile details">
+            <div class="hero-metrics__item">
+              <dt>BASED IN</dt>
+              <dd>Salem, TN</dd>
+            </div>
+            <div class="hero-metrics__item">
+              <dt>INSTAGRAM</dt>
+              <dd>@logesh.visual</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Featured Profile Frame (from D:\bike\logesh profile.png) -->
+        <div class="hero__stage reveal">
+          <div class="reel-stage-wrap" id="hero-tilt">
+            <div class="stage-meta stage-meta--top">
+              <span>LOGESH S M</span>
+              <span>SALEM, INDIA</span>
+            </div>
+
+            <div class="hero-profile-card">
+              <img
+                src="assets/logesh-profile.png"
+                alt="Logesh S M — Video Editor and Creative Content Partner"
+                class="hero-profile-card__img"
+              />
+              <div class="hero-reel-card__vignette" aria-hidden="true"></div>
+              <div class="safe-corners" aria-hidden="true"></div>
+
+              <div class="hero-reel-card__bottom">
+                <div class="hero-reel-card__info">
+                  <span class="hero-reel-card__kicker"></span>
+                  <span class="hero-reel-card__title">Logesh S M</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="stage-meta stage-meta--bottom">
+              <span>VIDEO EDITOR </span>
+              <span>@LOGESH.VISUAL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Monochrome Marquee Ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>VIDEO EDITING</span>
+        <span class="ticker__dot"></span>
+        <span>MOTION GRAPHICS</span>
+        <span class="ticker__dot"></span>
+        <span>SOCIAL MEDIA REELS</span>
+        <span class="ticker__dot"></span>
+        <span>COMMERCIAL FILMS</span>
+        <span class="ticker__dot"></span>
+        <span>SOUND DESIGN</span>
+        <span class="ticker__dot"></span>
+        <span>CREATIVE DIRECTION</span>
+        <span class="ticker__dot"></span>
+        <span>VIDEO EDITING</span>
+        <span class="ticker__dot"></span>
+        <span>MOTION GRAPHICS</span>
+        <span class="ticker__dot"></span>
+        <span>SOCIAL MEDIA REELS</span>
+        <span class="ticker__dot"></span>
+        <span>COMMERCIAL FILMS</span>
+        <span class="ticker__dot"></span>
+        <span>SOUND DESIGN</span>
+        <span class="ticker__dot"></span>
+        <span>CREATIVE DIRECTION</span>
+        <span class="ticker__dot"></span>
+      </div>
+    </div>
+
+    <!-- DaVinci Resolve Live Timeline Edits Animation -->
+    <section class="nle-section" aria-label="DaVinci Resolve timeline edit preview">
+      <div class="container">
+        <div class="nle-deck reveal">
+          <div class="nle-deck__bar">
+            <div class="nle-deck__left">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span class="nle-deck__title">DAVINCI RESOLVE &middot; EDIT TIMELINE</span>
+            </div>
+            <div class="nle-deck__center">
+              <span class="nle-tc" id="nle-tc">00:00:00:00</span>
+              <span class="nle-fps">60 FPS</span>
+            </div>
+            <button type="button" class="nle-toggle" id="nle-play-toggle" aria-pressed="true">
+              PAUSE TIMELINE
+            </button>
+          </div>
+
+          <div class="nle-ruler" aria-hidden="true">
+            <span>00:00</span>
+            <span>00:06</span>
+            <span>00:12</span>
+            <span>00:18</span>
+            <span>00:24</span>
+            <span>00:30</span>
+          </div>
+
+          <div class="nle-tracks" id="nle-tracks">
+            <div class="nle-playhead" id="nle-playhead" aria-hidden="true"></div>
+
+            <div class="nle-row">
+              <span class="nle-track-id">V3</span>
+              <div class="nle-lane">
+                <div class="nle-clip" style="left: 4%; width: 17%;" data-start="4" data-end="21">HOOK_TITLE</div>
+                <div class="nle-clip" style="left: 34%; width: 22%;" data-start="34" data-end="56">KINETIC_CAPTIONS</div>
+                <div class="nle-clip" style="left: 69%; width: 24%;" data-start="69" data-end="93">CTA_OVERLAY</div>
+              </div>
+            </div>
+
+            <div class="nle-row">
+              <span class="nle-track-id">V2</span>
+              <div class="nle-lane">
+                <div class="nle-clip" style="left: 18%; width: 18%;" data-start="18" data-end="36">B_ROLL_01</div>
+                <div class="nle-clip" style="left: 46%; width: 20%;" data-start="46" data-end="66">MOTION_UI</div>
+                <div class="nle-clip" style="left: 78%; width: 16%;" data-start="78" data-end="94">SPEED_RAMP</div>
+              </div>
+            </div>
+
+            <div class="nle-row">
+              <span class="nle-track-id">V1</span>
+              <div class="nle-lane">
+                <div class="nle-clip" style="left: 0%; width: 26%;" data-start="0" data-end="26">A_CAM_OPEN.MOV</div>
+                <div class="nle-clip" style="left: 26.5%; width: 27%;" data-start="26.5" data-end="53.5">CUT_BEAT_02.MOV</div>
+                <div class="nle-clip" style="left: 54%; width: 22%;" data-start="54" data-end="76">RESOLVE_GRADE.MOV</div>
+                <div class="nle-clip" style="left: 76.5%; width: 23.5%;" data-start="76.5" data-end="100">LOOP_OUT.MOV</div>
+              </div>
+            </div>
+
+            <div class="nle-row">
+              <span class="nle-track-id">A1</span>
+              <div class="nle-lane">
+                <div class="nle-clip nle-clip--audio" style="left: 0%; width: 100%;" data-start="0" data-end="100">
+                  <span>MASTER_MUSIC_BED.WAV</span>
+                  <span class="nle-wave" aria-hidden="true"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="nle-row">
+              <span class="nle-track-id">A2</span>
+              <div class="nle-lane">
+                <div class="nle-clip" style="left: 3%; width: 10%;" data-start="3" data-end="13">RISER</div>
+                <div class="nle-clip" style="left: 25%; width: 11%;" data-start="25" data-end="36">WHOOSH</div>
+                <div class="nle-clip" style="left: 52%; width: 10%;" data-start="52" data-end="62">HIT_02</div>
+                <div class="nle-clip" style="left: 75%; width: 12%;" data-start="75" data-end="87">SWISH</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Works: All 18 Real Videos -->
+    <section class="section reels-section" id="works">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">01 &mdash; SELECTED WORKS (20 VIDEOS)</p>
+            <h2 class="section-title">Creativity in<br /><em>Every Frame.</em></h2>
+            <p class="section-lead section-lead--tight">
+              Every project from my portfolio archive — click any card to watch the full video with sound.
+            </p>
+          </div>
+
+          <div class="reels-controls">
+            <div class="filter-tabs" id="filter-tabs" role="tablist" aria-label="Filter works by tier or style">
+              <div class="filter-indicator" id="filter-indicator" aria-hidden="true"></div>
+              <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">All (20)</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="basic">Basic (3)</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="gold">Gold (8)</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="premium">Premium (9)</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="motion">Motion (2)</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="commercial">Brand (5)</button>
+            </div>
+
+            <div class="view-toggle" role="group" aria-label="Layout view mode">
+              <button type="button" class="view-btn is-active" data-view="grid" aria-label="Grid layout" aria-pressed="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="4" y="4" width="6.5" height="16" rx="1" />
+                  <rect x="13.5" y="4" width="6.5" height="16" rx="1" />
+                </svg>
+              </button>
+              <button type="button" class="view-btn" data-view="strip" aria-label="Horizontal strip layout" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="2.5" y="5" width="5" height="14" rx="1" />
+                  <rect x="9.5" y="5" width="5" height="14" rx="1" />
+                  <rect x="16.5" y="5" width="5" height="14" rx="1" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Real 20 Videos Grid injected from script.js -->
+        <div class="reels-grid" id="reels-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- NEW: Pricing Section (Basic / Gold / Premium — Current Market Rates INR) -->
+    <section class="section pricing-section" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">02 &mdash; PRICING PACKAGES</p>
+            <h2 class="section-title">Project Packages</h2>
+            <p class="section-lead section-lead--tight">
+              Clear & Affordable Pricing
+            </p>
+          </div>
+
+          <div class="billing-toggle" role="tablist" aria-label="Pricing mode">
+            <button type="button" class="billing-btn is-active" role="tab" aria-selected="true" data-billing="single">
+              Per Reel
+            </button>
+            <button type="button" class="billing-btn" role="tab" aria-selected="false" data-billing="monthly">
+              Monthly Pack
+            </button>
+          </div>
+        </div>
+
+        <div class="pricing-grid reveal">
+          <!-- BASIC -->
+          <article class="price-card">
+            <div class="price-card__head">
+              <div class="price-card__label-row">
+                <span class="price-tier">BASIC</span>
+                
+              </div>
+              <div class="price-amount-row">
+                <span class="price-currency">&#8377;</span>
+                <span class="price-amount" data-single="600" data-monthly="5,400">600</span>
+                <span class="price-unit" data-single="/ reel" data-monthly="/ mo (10 reels)">/ reel</span>
+              </div>
+              <p class="price-range" data-single="Starter edit package · 1080×1920">
+                Starter edit package &middot; 
+              </p>
+              <p class="price-desc">
+                Clean, straightforward cuts for talking-head videos, Q&amp;A reels, and starter creators.
+              </p>
+            </div>
+
+            <div class="price-card__body">
+              <span class="price-list-label">EDIT INPUTS INCLUDED</span>
+              <ul class="price-features">
+                <li>Clean cuts (removing pauses, stutters &amp; dead air)</li>
+                <li>Standard readable captions / subtitles</li>
+                <li>Background music sync &amp; basic audio balance</li>
+                <li>Smooth basic transitions</li>
+                <li>Up to 60 seconds runtime (1080&times;1920, 9:16)</li>
+                <li>Maximum 3 revisions per video.</li>
+              </ul>
+            </div>
+
+            <div class="price-card__foot">
+              <button type="button" class="btn btn--outline btn--full" data-book-tier="Basic Package (₹600/reel)">
+                <span>Book Basic Cut</span>
+              </button>
+         
+            </div>
+          </article>
+
+          <!-- GOLD (Featured Inverted Card) -->
+          <article class="price-card price-card--featured">
+            <div class="price-card__head">
+              <div class="price-card__label-row">
+                <span class="price-tier">GOLD</span>
+               
+              </div>
+              <div class="price-amount-row">
+                <span class="price-currency">&#8377;</span>
+                <span class="price-amount" data-single="800" data-monthly="7,500">900</span>
+                <span class="price-unit" data-single="/ reel" data-monthly="/ mo (10 reels)">/ reel</span>
+              </div>
+              <p class="price-range" data-single="Most popular · Retention + motion">
+                Most popular &middot; Retention + motion
+              </p>
+              <p class="price-desc">
+                Retention-focused editing for creators, clinics, coaches, and growing brands.
+              </p>
+            </div>
+
+            <div class="price-card__body">
+              <span class="price-list-label">EVERYTHING IN BASIC, PLUS</span>
+              <ul class="price-features">
+                <li>Hook-first opening (first 2&ndash;3s pattern interrupt)</li>
+                <li>Dynamic kinetic typography &amp; highlighted captions</li>
+              
+                <li>B-roll inserts, overlays &amp; custom graphic callouts</li>
+                <li>Color correction &amp; Reels/Shorts safe-zone framing</li>
+                <li>Up to 90s runtime (1080&times;1920 or 4K vertical)</li>
+                <li>3 revision rounds &middot; 48-hour delivery</li>
+              </ul>
+            </div>
+
+            <div class="price-card__foot">
+              <button type="button" class="btn btn--solid-inv btn--full" data-book-tier="Gold Package (₹800/reel)">
+                <span>Book Gold Cut</span>
+              </button>
+           
+            </div>
+          </article>
+
+          <!-- PREMIUM -->
+          <article class="price-card">
+            <div class="price-card__head">
+              <div class="price-card__label-row">
+                <span class="price-tier">PREMIUM</span>
+               
+              </div>
+              <div class="price-amount-row">
+                <span class="price-currency">&#8377;</span>
+                <span class="price-amount" data-single="1,200" data-monthly="14,000">1,500</span>
+                <span class="price-unit" data-single="/ reel" data-monthly="/ mo (10 reels)">/ reel</span>
+              </div>
+              <p class="price-range" data-single="High-end motion · Full finishing">
+                High-end motion &middot; Full finishing
+              </p>
+              <p class="price-desc">
+                High-end motion graphics, commercial brand films, SaaS explainers &amp; paid social ads.
+              </p>
+            </div>
+
+            <div class="price-card__body">
+              <span class="price-list-label">EVERYTHING IN GOLD, PLUS</span>
+              <ul class="price-features">
+                <li>Custom motion graphics &amp; UI animation</li>
+                <li>animated data visuals</li>
+                <li>Full theatrical sound design &amp; immersive mix</li>
+                <li>Cinematic DaVinci Resolve color grading</li>
+                <li>2 alternate hook variants (for ad / reel testing)</li>
+                <li>Custom cover thumbnail design (Photoshop)</li>
+                <li>3 revision rounds &middot; Priority 24&ndash;48 hr delivery</li>
+              </ul>
+            </div>
+
+            <div class="price-card__foot">
+              <button type="button" class="btn btn--outline btn--full" data-book-tier="Premium Package (₹1,200/reel)">
+                <span>Book Premium Cut</span>
+              </button>
+            
+            </div>
+          </article>
+        </div>
+
+        <!-- Add-Ons & Market Terms -->
+        <div class="addons-strip reveal" aria-label="Optional add-ons">
+          <div class="addon-item">
+            <span class="addon-item__label">RUSH DELIVERY (&lt;24H)</span>
+            <span class="addon-item__val">+30%</span>
+          </div>
+          <div class="addon-item">
+            <span class="addon-item__label">EXTRA REVISION</span>
+            <span class="addon-item__val">&#8377;300 / round</span>
+          </div>
+          <div class="addon-item">
+            <span class="addon-item__label">HOOK / SCRIPT IDEATION</span>
+            <span class="addon-item__val">&#8377;400 / reel</span>
+          </div>
+          <div class="addon-item">
+            <span class="addon-item__label">SOURCE PROJECT FILES</span>
+            <span class="addon-item__val">&#8377;500 / project</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Before & After Editing Lab using Real Project Frames -->
+    <section class="section lab-section" id="lab">
+      <div class="container">
+        <div class="lab-grid">
+          <div class="lab-frame-col reveal">
+            <div
+              class="compare-reel"
+              id="compare-reel"
+              role="slider"
+              tabindex="0"
+              aria-label="Drag or use arrow keys to compare before editing and final graded video frame"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="50"
+            >
+              <!-- Right layer: Final Grade -->
+              <div class="compare-layer compare-layer--after">
+                <img
+                  src="assets/thumbs/vid-04.jpg"
+                  alt="Final graded frame preview"
+                  class="compare-img"
+                  id="lab-img-after"
+                  draggable="false"
+                />
+                <span class="compare-tag compare-tag--right">AFTER &middot; FINAL</span>
+              </div>
+
+              <!-- Left layer: Raw / Before -->
+              <div class="compare-layer compare-layer--before" id="compare-before">
+                <img
+                  src="assets/thumbs/vid-04.jpg"
+                  alt="Flat raw ungraded frame preview"
+                  class="compare-img"
+                  id="lab-img-before"
+                  draggable="false"
+                />
+                <span class="compare-tag compare-tag--left">BEFORE &middot; RAW</span>
+              </div>
+
+              <!-- Optional Instagram Reels / Shorts Safe Zone Overlay -->
+              <div class="ig-safe-overlay" id="ig-safe-overlay" aria-hidden="true">
+                <div class="ig-safe-top">
+                  <span>REELS SAFE TOP &middot; 14%</span>
+                </div>
+                <div class="ig-safe-rail">
+                  <span class="ig-icon"></span>
+                  <span class="ig-icon"></span>
+                  <span class="ig-icon"></span>
+                  <span class="ig-icon"></span>
+                </div>
+                <div class="ig-safe-bottom">
+                  <span>CAPTION / AUDIO ZONE &middot; 35%</span>
+                </div>
+              </div>
+
+              <!-- Split wipe divider -->
+              <div class="compare-handle" id="compare-handle" aria-hidden="true">
+                <div class="compare-handle__line"></div>
+                <div class="compare-handle__knob">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 6l-6 6 6 6M15 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lab-copy reveal">
+            <p class="eyebrow">03 &mdash; BEFORE &amp; AFTER EDITING</p>
+            <h2 class="section-title">Graded for<br /><em>visual impact.</em></h2>
+            <p class="lab-text">
+              Drag the vertical wipe slider across real frames from my projects to see
+              how flat Log footage transforms with a DaVinci Resolve contrast pass &mdash;
+              and toggle Instagram Reels &amp; YouTube Shorts safe zones.
+            </p>
+
+            <div class="lab-controls">
+              <div class="look-buttons" role="tablist" aria-label="Choose project frame">
+                <button type="button" class="look-btn is-active" role="tab" aria-selected="true" data-look="podcast">Studio 4K</button>
+                <button type="button" class="look-btn" role="tab" aria-selected="false" data-look="ramraj">Ramraj Dhoti</button>
+                <button type="button" class="look-btn" role="tab" aria-selected="false" data-look="pattassu">Pattassu Ep 1</button>
+                <button type="button" class="look-btn" role="tab" aria-selected="false" data-look="music">Zinema Music</button>
+              </div>
+
+              <button
+                type="button"
+                class="safe-toggle"
+                id="safe-zone-toggle"
+                aria-pressed="false"
+              >
+                <span class="safe-toggle__switch" aria-hidden="true"></span>
+                <span>Overlay Reels / Shorts Safe Zones</span>
+              </button>
+            </div>
+
+            <dl class="lab-specs">
+              <div>
+                <dt>SOURCE PROJECT</dt>
+                <dd id="spec-project">Studio Podcast Story (4K)</dd>
+              </div>
+              <div>
+                <dt>COLOR ENGINE</dt>
+                <dd id="spec-range">DaVinci Resolve Pipeline</dd>
+              </div>
+              <div>
+                <dt>RESOLUTION</dt>
+                <dd id="spec-res">2160 &times; 3840 &middot; 9:16</dd>
+              </div>
+              <div>
+                <dt>TIER</dt>
+                <dd id="spec-tier">Gold Package</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What I Do: All 6 Creative Services -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">04 &mdash; WHAT I DO</p>
+            <h2 class="section-title">My Creative<br /><em>Services.</em></h2>
+          </div>
+          <p class="section-lead">
+            From short-form reels to full brand films, motion graphics, and sound
+            design &mdash; every deliverable is built to communicate your story clearly.
+          </p>
+        </div>
+
+        <div class="capabilities reveal">
+          <article class="cap-row">
+            <div class="cap-row__id">
+              <span class="cap-row__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <circle cx="6" cy="6" r="2.5" />
+                  <circle cx="6" cy="18" r="2.5" />
+                  <path d="M8.2 7.8L20 19M8.2 16.2L20 5" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="cap-row__num">01</span>
+            </div>
+            <h3 class="cap-row__title">Video Editing</h3>
+            <p class="cap-row__desc">
+              Transforming raw footage into engaging, polished, and professional videos
+              with creative storytelling, smooth transitions, and cinematic visuals.
+            </p>
+            <span class="cap-row__tag">Storytelling</span>
+          </article>
+
+          <article class="cap-row">
+            <div class="cap-row__id">
+              <span class="cap-row__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <path d="M12 3l3.2 5.8L21 12l-5.8 3.2L12 21l-3.2-5.8L3 12l5.8-3.2z" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="cap-row__num">02</span>
+            </div>
+            <h3 class="cap-row__title">Motion Graphics</h3>
+            <p class="cap-row__desc">
+              Bringing ideas to life through dynamic animations, kinetic typography,
+              visual effects, and creative motion design.
+            </p>
+            <span class="cap-row__tag">After Effects</span>
+          </article>
+
+          <article class="cap-row">
+            <div class="cap-row__id">
+              <span class="cap-row__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <rect x="7" y="2.5" width="10" height="19" rx="2.2" />
+                  <path d="M10.5 9.5l4 2.5-4 2.5v-5z" fill="currentColor" stroke="none" />
+                </svg>
+              </span>
+              <span class="cap-row__num">03</span>
+            </div>
+            <h3 class="cap-row__title">Social Media Content</h3>
+            <p class="cap-row__desc">
+              Creating attention-grabbing Instagram Reels, YouTube Shorts, promotional
+              videos, and platform-focused content.
+            </p>
+            <span class="cap-row__tag">9:16 Vertical</span>
+          </article>
+
+          <article class="cap-row">
+            <div class="cap-row__id">
+              <span class="cap-row__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <rect x="3" y="8" width="18" height="12" rx="2" />
+                  <path d="M3 8l3-4h12l3 4M8 4l2 4M14 4l2 4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="cap-row__num">04</span>
+            </div>
+            <h3 class="cap-row__title">Commercial Video Production</h3>
+            <p class="cap-row__desc">
+              Producing high-quality brand films, product videos, advertisements, and
+              promotional content that communicate your brand&rsquo;s value.
+            </p>
+            <span class="cap-row__tag">Brand Films</span>
+          </article>
+
+          <article class="cap-row">
+            <div class="cap-row__id">
+              <span class="cap-row__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="cap-row__num">05</span>
+            </div>
+            <h3 class="cap-row__title">Sound Design</h3>
+            <p class="cap-row__desc">
+              Enhancing visual storytelling with immersive sound effects, audio
+              transitions, background music, and detailed sound design.
+            </p>
+            <span class="cap-row__tag">Audio Craft</span>
+          </article>
+
+          <article class="cap-row">
+            <div class="cap-row__id">
+              <span class="cap-row__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M15.5 8.5l-2.2 5.2-5.3 2.3 2.3-5.3z" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="cap-row__num">06</span>
+            </div>
+            <h3 class="cap-row__title">Creative Direction</h3>
+            <p class="cap-row__desc">
+              Developing visual concepts, creative ideas, and content directions that
+              align with brand identity and communication goals.
+            </p>
+            <span class="cap-row__tag">Concepts</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Creative Process: 5-Step Interactive Pipeline -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">05 &mdash; MY CREATIVE PROCESS</p>
+            <h2 class="section-title">From Concept<br /><em>to Creation.</em></h2>
+          </div>
+          <p class="section-lead">
+            Select any stage along the workflow timeline to see how raw ideas turn into
+            polished, platform-ready visual stories.
+          </p>
+        </div>
+
+        <div class="anatomy-board reveal">
+          <div class="anatomy-ruler" aria-hidden="true">
+            <span>01 DISCOVER</span>
+            <span>02 CONCEPTUALIZE</span>
+            <span>03 CREATE</span>
+            <span>04 REFINE</span>
+            <span>05 DELIVER</span>
+          </div>
+
+          <div class="anatomy-segments anatomy-segments--five" role="tablist" aria-label="Creative process steps">
+            <button type="button" class="segment is-active" role="tab" aria-selected="true" data-phase="discover">
+              <span class="segment__head">
+                <span class="segment__tc">STEP 01</span>
+                <svg class="segment__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                  <circle cx="11" cy="11" r="6.5" />
+                  <path d="M16 16l4.5 4.5" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="segment__name">Discover</span>
+            </button>
+            <button type="button" class="segment" role="tab" aria-selected="false" data-phase="conceptualize">
+              <span class="segment__head">
+                <span class="segment__tc">STEP 02</span>
+                <svg class="segment__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                  <path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.7.5 1.1 1.3 1.2 2.1h4.6c.1-.8.5-1.6 1.2-2.1A6 6 0 0012 3z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="segment__name">Conceptualize</span>
+            </button>
+            <button type="button" class="segment" role="tab" aria-selected="false" data-phase="create">
+              <span class="segment__head">
+                <span class="segment__tc">STEP 03</span>
+                <svg class="segment__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="M10 9.5l5 2.5-5 2.5v-5z" fill="currentColor" stroke="none" />
+                </svg>
+              </span>
+              <span class="segment__name">Create</span>
+            </button>
+            <button type="button" class="segment" role="tab" aria-selected="false" data-phase="refine">
+              <span class="segment__head">
+                <span class="segment__tc">STEP 04</span>
+                <svg class="segment__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                  <path d="M4 7h10M18 7h2M4 17h4M12 17h8M4 12h16" stroke-linecap="round" />
+                  <circle cx="16" cy="7" r="2" />
+                  <circle cx="10" cy="17" r="2" />
+                </svg>
+              </span>
+              <span class="segment__name">Refine</span>
+            </button>
+            <button type="button" class="segment" role="tab" aria-selected="false" data-phase="deliver">
+              <span class="segment__head">
+                <span class="segment__tc">STEP 05</span>
+                <svg class="segment__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                  <path d="M21 3L10 14M21 3l-6 18-5-7-7-5 18-6z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="segment__name">Deliver</span>
+            </button>
+          </div>
+
+          <div class="anatomy-detail" id="anatomy-detail" role="tabpanel">
+            <span class="anatomy-detail__index" id="phase-index">01 / DISCOVER</span>
+            <h3 class="anatomy-detail__title" id="phase-title">
+              Understanding your brand, audience, goals, and creative vision.
+            </h3>
+            <p class="anatomy-detail__desc" id="phase-desc">
+              Every project begins with clarity &mdash; aligning on what story you want to
+              tell, who needs to watch it, and the exact platform outcome you&rsquo;re
+              aiming for.
+            </p>
+            <div class="anatomy-detail__tags" id="phase-tags">
+              <span>Brand Alignment</span>
+              <span>Audience Clarity</span>
+              <span>Creative Goals</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me, Software & Tools, and Why Work With Me -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="slate-card reveal" aria-label="Logesh S M technical slate">
+            <div class="slate-clapper" aria-hidden="true"></div>
+            <div class="slate-body">
+              <div class="slate-row slate-row--head">
+                <span class="slate-label">CREATOR</span>
+                <span class="slate-value slate-value--lg">LOGESH S M</span>
+              </div>
+              <div class="slate-split">
+                <div class="slate-row">
+                  <span class="slate-label">BASE</span>
+                  <span class="slate-value">SALEM, TN</span>
+                </div>
+                <div class="slate-row">
+                  <span class="slate-label">COUNTRY</span>
+                  <span class="slate-value">INDIA</span>
+                </div>
+              </div>
+              <div class="slate-split">
+                <div class="slate-row">
+                  <span class="slate-label">WORKS</span>
+                  <span class="slate-value">18 PUBLISHED</span>
+                </div>
+                <div class="slate-row">
+                  <span class="slate-label">HANDLE</span>
+                  <span class="slate-value">@logesh.visual</span>
+                </div>
+              </div>
+              <div class="slate-row">
+                <span class="slate-label">SOFTWARE &amp; TOOLS</span>
+                <span class="slate-value">DaVinci Resolve &middot; After Effects &middot; Photoshop</span>
+              </div>
+              <div class="slate-row slate-row--foot">
+                <span class="slate-label">STATUS</span>
+                <span class="slate-status">
+                  <span class="pulse-dot" aria-hidden="true"></span>
+                  OPEN FOR COLLABORATION
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-copy reveal">
+            <p class="eyebrow">06 &mdash; ABOUT ME</p>
+            <h2 class="section-title">Creativity Meets<br /><em>Storytelling.</em></h2>
+            <p class="about-text">
+              I&rsquo;m Logesh S M, a passionate Video Editor and Creative Content Partner
+              based in Salem, Tamil Nadu, India.
+            </p>
+            <p class="about-text">
+              I believe every video has a story to tell. My approach goes beyond basic
+              editing &mdash; I focus on storytelling, visual aesthetics, motion, and sound
+              to create content that captures attention and leaves a lasting impression.
+            </p>
+            <p class="about-text">
+              From short-form social media content to cinematic brand films and motion
+              graphics, I turn concepts into meaningful visual experiences. My mission is
+              to help brands and creators communicate better, build their identity, and
+              connect with their audience through creative content.
+            </p>
+
+            <div class="tools-block">
+              <span class="field__label">SOFTWARE &amp; TOOLS</span>
+              <div class="tool-list" aria-label="Software and tools">
+                <span>
+                  <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                    <circle cx="12" cy="8.5" r="2.7" />
+                    <circle cx="8.5" cy="14.5" r="2.7" />
+                    <circle cx="15.5" cy="14.5" r="2.7" />
+                  </svg>
+                  DaVinci Resolve
+                </span>
+                <span>
+                  <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                    <path d="M12 3l8 9-8 9-8-9z" stroke-linejoin="round" />
+                    <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none" />
+                  </svg>
+                  Adobe After Effects
+                </span>
+                <span>
+                  <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                    <path d="M12 3L3 8l9 5 9-5-9-5zM3 13l9 5 9-5M3 17.5l9 4.5 9-4.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  Adobe Photoshop
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-block reveal">
+          <div class="why-block__head">
+            <p class="eyebrow">WHY WORK WITH ME?</p>
+            <h3 class="why-block__title">Crafted with intent, <em>from frame one.</em></h3>
+          </div>
+
+          <ul class="why-grid" aria-label="Reasons to work with Logesh S M">
+            <li><span class="why-num">01</span><span>Creative storytelling approach.</span></li>
+            <li><span class="why-num">02</span><span>Attention to every visual detail.</span></li>
+            <li><span class="why-num">03</span><span>Strong focus on quality and consistency.</span></li>
+            <li><span class="why-num">04</span><span>Engaging motion graphics and animations.</span></li>
+            <li><span class="why-num">05</span><span>Professional sound design.</span></li>
+            <li><span class="why-num">06</span><span>Understanding of digital content and branding.</span></li>
+            <li><span class="why-num">07</span><span>Passion for creating meaningful visual experiences.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Let's Connect -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">07 &mdash; LET&rsquo;S CONNECT</p>
+          <h2 class="section-title">Have an Idea?<br /><em>Let&rsquo;s Make It Visual.</em></h2>
+          <p class="contact-text">
+            Great content starts with a great idea. Whether you&rsquo;re a business,
+            brand, creator, or agency, let&rsquo;s collaborate and create something that
+            makes an impact.
+          </p>
+
+          <div class="identity-card">
+            <p class="identity-card__name">Logesh S M</p>
+            <p class="identity-card__role">Video Editor &amp; Creative Content Partner</p>
+            <p class="identity-card__loc">Salem, Tamil Nadu, India</p>
+          </div>
+
+          <div class="contact-rows">
+            <div class="contact-row">
+              <div class="contact-row__main">
+                <span class="contact-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="M3 7l9 6 9-6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-row__label">EMAIL</span>
+                  <a href="mailto:smlogesh01@gmail.com" class="contact-row__value" id="email-link">smlogesh01@gmail.com</a>
+                </div>
+              </div>
+              <button type="button" class="copy-btn" data-copy="smlogesh01@gmail.com">Copy</button>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-row__main">
+                <span class="contact-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-row__label">PHONE / WHATSAPP</span>
+                  <a href="tel:+918643834577" class="contact-row__value">+91 8643834577</a>
+                </div>
+              </div>
+              <div class="contact-row__btns">
+                <a
+                  href="https://wa.me/918643834577"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="copy-btn"
+                >
+                  WhatsApp
+                </a>
+                <button type="button" class="copy-btn" data-copy="+91 8643834577">Copy</button>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-row__main">
+                <span class="contact-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <rect x="3" y="3" width="18" height="18" rx="5" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-row__label">INSTAGRAM</span>
+                  <a
+                    href="https://instagram.com/logesh.visual"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-row__value"
+                  >
+                    @logesh.visual
+                  </a>
+                </div>
+              </div>
+              <a
+                href="https://instagram.com/logesh.visual"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="copy-btn"
+              >
+                Follow
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <form class="brief-form reveal" id="inquiry-form" novalidate>
+          <div class="form-row">
+            <label class="field">
+              <span class="field__label">Name</span>
+              <input type="text" id="form-name" name="name" placeholder="Your name" required />
+            </label>
+            <label class="field">
+              <span class="field__label">Email</span>
+              <input type="email" id="form-email" name="email" placeholder="you@brand.com" required />
+            </label>
+          </div>
+
+          <label class="field">
+            <span class="field__label">Phone / WhatsApp Number (Optional)</span>
+            <input type="tel" id="form-phone" name="phone" placeholder="+91 98765 43210" />
+          </label>
+
+          <fieldset class="fieldset">
+            <legend class="field__label">Choose Package</legend>
+            <div class="chip-group">
+              <label class="chip">
+                <input type="radio" name="service" value="Basic Package (₹600/reel)" />
+                <span>Basic (&#8377;600)</span>
+              </label>
+              <label class="chip">
+                <input type="radio" name="service" value="Gold Package (₹900/reel)" checked />
+                <span>Gold (&#8377;900)</span>
+              </label>
+              <label class="chip">
+                <input type="radio" name="service" value="Premium Package (₹1,500/reel)" />
+                <span>Premium (&#8377;1,500)</span>
+              </label>
+              <label class="chip">
+                <input type="radio" name="service" value="Monthly Retainer" />
+                <span>Monthly Pack</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <label class="field">
+            <span class="field__label">Project Idea / Footage Link</span>
+            <textarea
+              id="form-brief"
+              name="brief"
+              rows="4"
+              placeholder="Share your concept, number of reels, timeline, or Drive link..."
+              required
+            ></textarea>
+          </label>
+
+          <label class="auto-wa-check">
+            <input type="checkbox" id="also-whatsapp" checked />
+            <span>Also send via WhatsApp (+91 8643834577) for instant reply</span>
+          </label>
+
+          <button type="submit" class="btn btn--solid btn--full" id="submit-brief-btn">
+            <span>Send Message (Auto-Email + WhatsApp)</span>
+          </button>
+          <button type="button" class="btn btn--outline btn--full" id="email-brief-btn">
+            <span>Open Email App Instead</span>
+          </button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="container closing-banner reveal">
+        <p class="closing-banner__line">LET&rsquo;S CREATE SOMETHING <em>EXTRAORDINARY.</em></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="footer-year">2026</span> LOGESH S M</span>
+      <span>SALEM, TAMIL NADU, INDIA &middot; 18 REAL WORKS</span>
+      <a href="#top" class="footer-top">TOP &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Full 9:16 Vertical Screening Room Modal (Real HTML5 Video Playback) -->
+  <div
+    class="modal"
+    id="reel-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal__backdrop" data-close-modal></div>
+
+    <div class="modal__dialog">
+      <div class="modal__player-col">
+        <div class="modal-player" id="modal-player">
+          <div class="modal-player__stage" id="modal-stage">
+            <video
+              id="modal-video"
+              class="modal-player__video"
+              playsinline
+              controls
+              preload="metadata"
+            ></video>
+
+            <iframe
+              id="modal-drive-frame"
+              class="modal-player__iframe"
+              allow="autoplay; fullscreen"
+              allowfullscreen
+              title="Google Drive video player"
+              hidden
+            ></iframe>
+
+            <div class="modal-fallback" id="modal-fallback" hidden>
+              <img id="modal-fallback-thumb" src="" alt="" class="modal-fallback__img" />
+              <div class="modal-fallback__scrim"></div>
+              <div class="modal-fallback__content">
+                <span class="mono-pill">GOOGLE DRIVE</span>
+                <p class="modal-fallback__text">
+                  Watch this project directly on Google Drive in full quality.
+                </p>
+                <a
+                  id="modal-fallback-drive"
+                  href="https://drive.google.com/drive/folders/1kK0FWaV7ML2UnjaVqGfqPJswykhl6Tq-"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--solid"
+                >
+                  <span>Open in Google Drive &nearr;</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="ig-safe-overlay modal-safe" id="modal-safe-overlay" aria-hidden="true">
+              <div class="ig-safe-top"><span>SAFE TOP &middot; 14%</span></div>
+              <div class="ig-safe-rail">
+                <span class="ig-icon"></span>
+                <span class="ig-icon"></span>
+                <span class="ig-icon"></span>
+                <span class="ig-icon"></span>
+              </div>
+              <div class="ig-safe-bottom"><span>CAPTION ZONE &middot; 35%</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal__info-col">
+        <div class="modal__topbar">
+          <span class="modal__index" id="modal-index">WORK 01 / 18</span>
+          <div class="modal__actions">
+            <button type="button" class="icon-btn" id="modal-safe-btn" aria-label="Toggle safe zone guides" aria-pressed="false" title="Toggle Safe Zones">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="6" y="2.5" width="12" height="19" rx="2" />
+                <path d="M6 7h12M6 16h12" stroke-dasharray="2 2" />
+              </svg>
+            </button>
+            <button type="button" class="icon-btn" id="modal-prev" aria-label="Previous work">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button type="button" class="icon-btn" id="modal-next" aria-label="Next work">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button type="button" class="icon-btn" data-close-modal aria-label="Close screening room">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="modal__body">
+          <p class="eyebrow" id="modal-category">GOLD &middot; MOTION</p>
+          <h3 class="modal__title" id="modal-title">Project Title</h3>
+          <p class="modal__desc" id="modal-desc"></p>
+
+          <dl class="modal-specs" id="modal-specs"></dl>
+
+          <div class="modal-keys" aria-hidden="true">
+            <span><kbd>SPACE</kbd> Play</span>
+            <span><kbd>&larr;</kbd> <kbd>&rarr;</kbd> Switch</span>
+            <span><kbd>ESC</kbd> Close</span>
+          </div>
+        </div>
+
+        <div class="modal__footer modal__footer--stack">
+          <button type="button" class="btn btn--solid btn--full" id="modal-book-btn">
+            <span>Order This Edit Style on WhatsApp</span>
+          </button>
+          <a
+            href="https://drive.google.com/drive/folders/1kK0FWaV7ML2UnjaVqGfqPJswykhl6Tq-"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--outline btn--full"
+            id="modal-drive-btn"
+          >
+            <span>Open Video on Google Drive &nearr;</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
