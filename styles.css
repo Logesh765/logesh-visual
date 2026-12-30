@@ -475,6 +475,34 @@ code {
   overflow-wrap: break-word;
 }
 
+.typing-wrap {
+  display: inline-flex;
+  align-items: baseline;
+  white-space: nowrap;
+  min-height: 1em;
+  vertical-align: baseline;
+}
+
+.typing-text {
+  display: inline-block;
+  min-width: 0.08em;
+}
+
+.typing-caret {
+  display: inline-block;
+  width: 2.5px;
+  height: 0.82em;
+  margin-left: 0.08em;
+  background: var(--fg);
+  vertical-align: -0.06em;
+  animation: caret-blink 0.9s steps(1) infinite;
+}
+
+@keyframes caret-blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
 .hero__subtitle {
   margin-top: 1.6rem;
   max-width: 45ch;
@@ -3060,6 +3088,457 @@ code {
   border-top: 1px solid var(--fg-12);
 }
 
+/* Specialty Pricing Strip (Motion Graphics ₹2,500 & Podcast ₹3,000) */
+.specialty-strip {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 2.2vw, 1.5rem);
+}
+
+.specialty-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1.4rem clamp(1.35rem, 2.6vw, 1.85rem);
+  border-radius: 14px;
+  border: 1px solid var(--fg-18);
+  background: var(--fg-03);
+  transition: transform 0.35s var(--ease), border-color 0.25s ease, background 0.25s ease;
+}
+
+.specialty-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--fg-54);
+  background: var(--fg-06);
+}
+
+.specialty-card__info {
+  max-width: 34ch;
+  min-width: 0;
+}
+
+.specialty-card__desc {
+  margin-top: 0.45rem;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--fg-72);
+}
+
+.specialty-card__action {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.specialty-card__price {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 2.8vw, 2.35rem);
+  line-height: 1;
+  color: var(--fg);
+  white-space: nowrap;
+}
+
+.specialty-card__price span {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: var(--fg-54);
+  margin-left: 0.15rem;
+}
+
+/* ==========================================================================
+   My Creative Services — Minimal 3D Animated Icon Workflow
+   ========================================================================== */
+.workflow-rail {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  margin-bottom: 1.85rem;
+}
+
+.workflow-rail__line {
+  position: relative;
+  flex: 1;
+  height: 1px;
+  background: var(--fg-18);
+  overflow: hidden;
+}
+
+.workflow-rail__pulse {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -20%;
+  width: 22%;
+  background: linear-gradient(90deg, transparent, var(--fg), transparent);
+  animation: rail-scan 4.2s linear infinite;
+}
+
+@keyframes rail-scan {
+  from { left: -24%; }
+  to { left: 108%; }
+}
+
+.workflow-rail__label {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.14em;
+  color: var(--fg-54);
+  white-space: nowrap;
+}
+
+.services-workflow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
+}
+
+.wf-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.35rem, 2.4vw, 1.85rem);
+  border-radius: 16px;
+  border: 1px solid var(--fg-18);
+  background: var(--fg-03);
+  overflow: hidden;
+  transition:
+    transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.3s ease,
+    background 0.3s ease;
+}
+
+.wf-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 80% 18%, var(--fg-06), transparent 58%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+}
+
+.wf-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--fg-54);
+  background: var(--fg-06);
+}
+
+.wf-card:hover::after {
+  opacity: 1;
+}
+
+.wf-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.wf-card__num {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  color: var(--fg-54);
+}
+
+.wf-card__tag {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.26rem 0.62rem;
+  border-radius: 999px;
+  border: 1px solid var(--fg-18);
+  color: var(--fg-72);
+}
+
+.icon3d-stage {
+  height: 92px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-block: 1.1rem 0.65rem;
+  perspective: 600px;
+}
+
+.icon3d {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  transform-style: preserve-3d;
+  transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* 01: 3D Stacked Film Layers */
+.icon3d--layers {
+  transform: rotateX(56deg) rotateZ(-36deg);
+  animation: float-layers 4.8s ease-in-out infinite alternate;
+}
+
+.wf-card:hover .icon3d--layers {
+  animation-play-state: paused;
+  transform: rotateX(48deg) rotateZ(-22deg) scale(1.08);
+}
+
+.l-plane {
+  position: absolute;
+  inset: 6px;
+  border-radius: 7px;
+  border: 1.5px solid var(--fg);
+  background: var(--bg-82);
+}
+
+.l-plane--1 {
+  transform: translateZ(0px);
+  opacity: 0.35;
+}
+
+.l-plane--2 {
+  transform: translateZ(14px);
+  opacity: 0.68;
+}
+
+.l-plane--3 {
+  transform: translateZ(28px);
+  background: var(--fg);
+  opacity: 0.96;
+}
+
+@keyframes float-layers {
+  from { transform: rotateX(56deg) rotateZ(-38deg) translateY(2px); }
+  to { transform: rotateX(60deg) rotateZ(-30deg) translateY(-4px); }
+}
+
+/* 02: 3D Rotating Motion Cube */
+.icon3d--cube {
+  margin-left: 8px;
+  width: 38px;
+  height: 38px;
+  animation: spin-cube 9s linear infinite;
+}
+
+.wf-card:hover .icon3d--cube {
+  animation-duration: 3.5s;
+}
+
+.c-face {
+  position: absolute;
+  width: 38px;
+  height: 38px;
+  border: 1.5px solid var(--fg);
+  background: var(--bg-65);
+  border-radius: 4px;
+}
+
+.c-face--f  { transform: translateZ(19px); }
+.c-face--b  { transform: rotateY(180deg) translateZ(19px); }
+.c-face--r  { transform: rotateY(90deg) translateZ(19px); background: var(--fg-18); }
+.c-face--l  { transform: rotateY(-90deg) translateZ(19px); background: var(--fg-18); }
+.c-face--t  { transform: rotateX(90deg) translateZ(19px); background: var(--fg-12); }
+.c-face--bt { transform: rotateX(-90deg) translateZ(19px); }
+
+@keyframes spin-cube {
+  0%   { transform: rotateX(-24deg) rotateY(0deg); }
+  100% { transform: rotateX(-24deg) rotateY(360deg); }
+}
+
+/* 03: 3D Tilted 9:16 Vertical Phone Slab */
+.icon3d--phone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.p-slab {
+  position: relative;
+  width: 32px;
+  height: 54px;
+  border-radius: 7px;
+  border: 1.5px solid var(--fg);
+  background: var(--bg);
+  box-shadow: -5px 6px 0 var(--fg-18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotateY(-22deg) rotateX(10deg);
+  animation: tilt-phone 4.4s ease-in-out infinite alternate;
+}
+
+.wf-card:hover .p-slab {
+  transform: rotateY(-6deg) rotateX(4deg) translateY(-3px) scale(1.06);
+  box-shadow: -3px 5px 0 var(--fg-36);
+}
+
+.p-play {
+  width: 0;
+  height: 0;
+  margin-left: 2px;
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
+  border-left: 10px solid var(--fg);
+}
+
+.p-shadow {
+  position: absolute;
+  bottom: -4px;
+  width: 34px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--fg-12);
+  filter: blur(3px);
+}
+
+@keyframes tilt-phone {
+  from { transform: rotateY(-26deg) rotateX(10deg) translateY(2px); }
+  to   { transform: rotateY(-12deg) rotateX(6deg) translateY(-4px); }
+}
+
+/* 04: 3D Clapperboard Hinge */
+.icon3d--clap {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-bottom: 4px;
+  transform: rotateY(-18deg) rotateX(8deg);
+}
+
+.cl-top {
+  width: 50px;
+  height: 11px;
+  border: 1.5px solid var(--fg);
+  border-radius: 3px 3px 0 0;
+  background: repeating-linear-gradient(
+    -55deg,
+    var(--fg) 0 7px,
+    var(--bg) 7px 14px
+  );
+  transform-origin: left bottom;
+  animation: clap-motion 3.6s var(--ease) infinite;
+}
+
+.cl-body {
+  width: 50px;
+  height: 30px;
+  border: 1.5px solid var(--fg);
+  border-top: none;
+  border-radius: 0 0 5px 5px;
+  background: var(--bg);
+  box-shadow: -5px 6px 0 var(--fg-18);
+}
+
+.wf-card:hover .icon3d--clap {
+  transform: rotateY(-6deg) rotateX(2deg) scale(1.06);
+}
+
+@keyframes clap-motion {
+  0%, 70%, 100% { transform: rotateZ(0deg); }
+  20%, 38%     { transform: rotateZ(-22deg); }
+}
+
+/* 05: 3D Isometric Sound Equalizer */
+.icon3d--eq {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  height: 46px;
+  transform: rotateX(12deg) rotateY(-22deg);
+}
+
+.eq-bar {
+  width: 8px;
+  border-radius: 3px;
+  background: var(--fg);
+  box-shadow: -3px 3px 0 var(--fg-36);
+  transform-origin: bottom center;
+  animation: eq-bounce 1.4s ease-in-out infinite alternate;
+}
+
+.eq-bar--1 { height: 26px; animation-delay: 0s; }
+.eq-bar--2 { height: 44px; animation-delay: 0.25s; }
+.eq-bar--3 { height: 34px; animation-delay: 0.5s; }
+.eq-bar--4 { height: 22px; animation-delay: 0.15s; }
+
+@keyframes eq-bounce {
+  from { transform: scaleY(0.38); opacity: 0.65; }
+  to   { transform: scaleY(1); opacity: 1; }
+}
+
+/* 06: 3D Orbital Gyroscope Rings */
+.icon3d--orbit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.o-ring {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1.5px solid var(--fg);
+}
+
+.o-ring--1 {
+  animation: orbit-a 6s linear infinite;
+}
+
+.o-ring--2 {
+  opacity: 0.6;
+  animation: orbit-b 7.5s linear infinite reverse;
+}
+
+.o-core {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--fg);
+  box-shadow: 0 0 18px var(--fg-54);
+}
+
+@keyframes orbit-a {
+  from { transform: rotateX(62deg) rotateZ(0deg); }
+  to   { transform: rotateX(62deg) rotateZ(360deg); }
+}
+
+@keyframes orbit-b {
+  from { transform: rotateY(64deg) rotateX(24deg) rotateZ(0deg); }
+  to   { transform: rotateY(64deg) rotateX(24deg) rotateZ(360deg); }
+}
+
+.wf-card__title {
+  font-size: clamp(1.18rem, 1.8vw, 1.42rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.16;
+}
+
+.wf-card__desc {
+  margin-top: 0.65rem;
+  font-size: 0.89rem;
+  line-height: 1.58;
+  color: var(--fg-72);
+  flex: 1;
+}
+
+.wf-card__arrow {
+  margin-top: 1.25rem;
+  align-self: flex-end;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  color: var(--fg-54);
+  transition: transform 0.3s var(--ease), color 0.25s ease;
+}
+
+.wf-card:hover .wf-card__arrow {
+  transform: translateX(4px);
+  color: var(--fg);
+}
+
 /* ==========================================================================
    Toast & Reveal
    ========================================================================== */
@@ -3097,6 +3576,14 @@ code {
 
   .reels-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .services-workflow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .specialty-strip {
+    grid-template-columns: 1fr;
   }
 
   .lab-grid,
@@ -3218,6 +3705,10 @@ code {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .workflow-rail__label {
+    display: none;
+  }
+
   .why-grid {
     grid-template-columns: 1fr;
   }
@@ -3286,8 +3777,17 @@ code {
   .lab-specs,
   .modal-specs,
   .anatomy-segments--five,
-  .addons-strip {
+  .addons-strip,
+  .services-workflow {
     grid-template-columns: 1fr;
+  }
+
+  .wf-card__arrow {
+    transform: rotate(90deg);
+  }
+
+  .wf-card:hover .wf-card__arrow {
+    transform: rotate(90deg) translateX(3px);
   }
 
   .addon-item {

@@ -23,7 +23,7 @@ const REELS = [
     title: 'Motion Breakdown — 001',
     tier: 'premium',
     tierLabel: 'MOTION',
-    price: '₹1,500',
+    price: '₹2,500',
     category: 'motion',
     categoryLabel: 'Before & After Motion',
     duration: '00:08',
@@ -43,7 +43,7 @@ const REELS = [
     title: 'UI & App Motion — 002',
     tier: 'premium',
     tierLabel: 'MOTION',
-    price: '₹1,500',
+    price: '₹2,500',
     category: 'motion',
     categoryLabel: 'UI Motion Design',
     duration: '00:41',
@@ -65,7 +65,7 @@ const REELS = [
     title: 'Podcast Edit 01 — Winning Mindset',
     tier: 'premium',
     tierLabel: 'PODCAST',
-    price: '₹1,500',
+    price: '₹3,000',
     category: 'podcast',
     categoryLabel: 'Podcast Episode',
     duration: '01:41',
@@ -86,7 +86,7 @@ const REELS = [
     title: 'Podcast Edit 02 — Studio Conversation',
     tier: 'premium',
     tierLabel: 'PODCAST',
-    price: '₹1,500',
+    price: '₹3,000',
     category: 'podcast',
     categoryLabel: 'Podcast Episode',
     duration: '01:16',
@@ -1342,10 +1342,47 @@ function initScrollParallax() {
   );
 }
 
+/* --------------------------------------------------------------------------
+   13. Hero Typing Animation for "Visual Stories."
+   -------------------------------------------------------------------------- */
+function initTypingAnimation() {
+  const el = document.getElementById('typed-stories');
+  if (!el || reducedMotion) return;
+
+  const phrase = 'Visual Stories.';
+  let idx = phrase.length;
+  let deleting = true;
+
+  function tick() {
+    if (deleting) {
+      idx -= 1;
+      el.textContent = phrase.slice(0, idx);
+      if (idx <= 0) {
+        deleting = false;
+        setTimeout(tick, 450);
+        return;
+      }
+      setTimeout(tick, 58);
+    } else {
+      idx += 1;
+      el.textContent = phrase.slice(0, idx);
+      if (idx >= phrase.length) {
+        deleting = true;
+        setTimeout(tick, 2200);
+        return;
+      }
+      setTimeout(tick, 105);
+    }
+  }
+
+  setTimeout(tick, 1800);
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   renderReels();
   initNleTimeline();
   initScrollParallax();
+  initTypingAnimation();
 
   requestAnimationFrame(() => moveFilterIndicator(document.querySelector('.filter-tab.is-active')));
   if (document.fonts && document.fonts.ready) {
