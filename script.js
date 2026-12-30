@@ -13,7 +13,7 @@
    - `driveUrl`: Opens the individual video or your Drive folder if clicked
    -------------------------------------------------------------------------- */
 const DRIVE_FOLDER_URL =
-  'https://drive.google.com/drive/folders/1kK0FWaV7ML2UnjaVqGfqPJswykhl6Tq-';
+  'https://drive.google.com/drive/folders/1YbUN4o9cWtQnO6dDKgFc84RClJyz-_s9';
 
 const REELS = [
   /* ── MOTION GRAPHICS (New Volume E:\ — ONLY 001 & 002) ── */
@@ -31,6 +31,7 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/motion-001.jpg',
     videoUrl: '/videos-e/001.mp4',
+    liveVideoUrl: 'https://github.com/Logesh765/logesh-visual/releases/download/v1-motion/001.mp4',
     role: 'Motion Graphics · Resolve Breakdown',
     software: 'DaVinci Resolve · After Effects',
     description:
@@ -50,13 +51,14 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/motion-002.jpg',
     videoUrl: '/videos-e/002.mp4',
+    liveVideoUrl: 'https://github.com/Logesh765/logesh-visual/releases/download/v1-motion/002.mp4',
     role: 'UI Animation · Kinetic Graphics',
     software: 'DaVinci Resolve · After Effects',
     description:
       'Clean UI & app-screen motion graphics showcase transforming audio narration into interactive mobile animations.'
   },
 
-  /* ── BASIC TIER (600 folder — 3 videos) ── */
+  /* ── BASIC TIER (Basic Shared folder — 4 videos) ── */
   {
     id: 'vid-01',
     index: '03',
@@ -71,14 +73,35 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/vid-01.jpg',
     videoUrl: '/videos/600/Alcohol.mp4',
+    driveId: '1eO1zh810NbroruwEtBiLNIxjRYNom0pl',
     role: 'Clean Cuts · Split Reference',
     software: 'DaVinci Resolve',
     description:
       'Educational healthcare reel pairing clear doctor narration with a top-half movie reference clip, clean statutory overlay, and tight speech pacing.'
   },
   {
-    id: 'vid-02',
+    id: 'vid-p04',
     index: '04',
+    title: 'Studio Talking Reel — Project 04',
+    tier: 'basic',
+    tierLabel: 'BASIC',
+    price: '₹600',
+    category: 'reels',
+    categoryLabel: 'Creator Talk',
+    duration: '00:40',
+    resolution: '1080×1920',
+    ratio: '9:16',
+    thumb: 'assets/thumbs/vid-00-p04.jpg',
+    videoUrl: '',
+    driveId: '1ATRy2ctOebjC44POeLrecTCL1KRcUS47',
+    role: 'Clean Cuts · Lighting Grade',
+    software: 'DaVinci Resolve',
+    description:
+      'Warm studio talking-head reel edited with crisp pacing, clean audio balance, and natural portrait framing.'
+  },
+  {
+    id: 'vid-02',
+    index: '05',
     title: 'This or That — Dental Q&A',
     tier: 'basic',
     tierLabel: 'BASIC',
@@ -90,6 +113,7 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/vid-02.jpg',
     videoUrl: '/videos/600/this%20or%20that%2002.mp4',
+    driveId: '13CS7fu2MdsWApVcTzRUVYtmly2YKI7Xg',
     role: 'Trimming · Center Captions',
     software: 'DaVinci Resolve',
     description:
@@ -97,7 +121,7 @@ const REELS = [
   },
   {
     id: 'vid-03',
-    index: '05',
+    index: '06',
     title: 'Tooth Pain Explained',
     tier: 'basic',
     tierLabel: 'BASIC',
@@ -109,16 +133,17 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/vid-03.jpg',
     videoUrl: '/videos/600/TOOTH%20PAIN%20FILE(NEW).mp4',
+    driveId: '1pVZSCJ4BEdfoViImUrGMo-dGg2vRUrDB',
     role: 'Clean Edit · Audio Sync',
     software: 'DaVinci Resolve',
     description:
       'Crisp short-form dental awareness edit cutting straight to expressive hooks, clear audio leveling, and easy mobile readability.'
   },
 
-  /* ── GOLD TIER (700 folder — 8 videos) ── */
+  /* ── GOLD TIER (Gold Shared folder — 8 videos) ── */
   {
     id: 'vid-04',
-    index: '06',
+    index: '07',
     title: 'Studio Podcast Story (4K)',
     tier: 'gold',
     tierLabel: 'GOLD',
@@ -130,6 +155,7 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/vid-04.jpg',
     videoUrl: '/videos/700/BROWN%20FILE.mp4',
+    driveId: '1x-UIQLa7URsxMrbb-9ka4oeFrnoyO_Dq',
     role: '4K Edit · Color Balance · SFX',
     software: 'DaVinci Resolve',
     description:
@@ -137,7 +163,7 @@ const REELS = [
   },
   {
     id: 'vid-05',
-    index: '07',
+    index: '08',
     title: 'Clinic Revenue Breakdown',
     tier: 'gold',
     tierLabel: 'GOLD',
@@ -149,6 +175,7 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/vid-05.jpg',
     videoUrl: '/videos/700/clinic-file.mp4',
+    driveId: '1ZRl6-JW2mrxAr6ZZpyOzsasoEaOpcLlI',
     role: 'Graphic Stack · Captions · SFX',
     software: 'After Effects · Resolve',
     description:
@@ -156,7 +183,7 @@ const REELS = [
   },
   {
     id: 'vid-06',
-    index: '08',
+    index: '09',
     title: 'Building an Authentic Burger Shop',
     tier: 'gold',
     tierLabel: 'GOLD',
@@ -168,6 +195,7 @@ const REELS = [
     ratio: '4:3',
     thumb: 'assets/thumbs/vid-06.jpg',
     videoUrl: '/videos/700/file.mp4',
+    driveId: '1cQ22LLoW9gjIKvDK203wXqryB2W157QG',
     role: 'Story Edit · UI Search Cards',
     software: 'After Effects · Resolve',
     description:
@@ -175,7 +203,7 @@ const REELS = [
   },
   {
     id: 'vid-07',
-    index: '09',
+    index: '10',
     title: 'AI Jobs Takeover — IIT Patna',
     tier: 'gold',
     tierLabel: 'GOLD',
@@ -187,6 +215,7 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/vid-07.jpg',
     videoUrl: '/videos/700/IIT%20PATNA.mp4',
+    driveId: '1NCcWoWGi-SBbD8lfcAJCYH_JLf93x8zq',
     role: 'Kinetic Type · Icons · SFX',
     software: 'After Effects · Resolve',
     description:
@@ -194,7 +223,7 @@ const REELS = [
   },
   {
     id: 'vid-08',
-    index: '10',
+    index: '11',
     title: '4 Things Breakdown Reel',
     tier: 'gold',
     tierLabel: 'GOLD',
@@ -206,6 +235,7 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/vid-08.jpg',
     videoUrl: '/videos/700/LORRY.mp4',
+    driveId: '1BBtclTQ1UsM-Jjfz3ManHN7ea5wGZpzA',
     role: 'Motion Callouts · Sound · Grade',
     software: 'After Effects · Resolve',
     description:
@@ -213,7 +243,7 @@ const REELS = [
   },
   {
     id: 'vid-09',
-    index: '11',
+    index: '12',
     title: 'Ramraj Dhoti Campaign',
     tier: 'gold',
     tierLabel: 'GOLD',
@@ -225,6 +255,7 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/vid-09.jpg',
     videoUrl: '/videos/700/RAMRAJ.mp4',
+    driveId: '1i91U_S6rABkXDfyTmd1aTDqiecPlJoQF',
     role: 'Commercial Edit · Natural Grade',
     software: 'DaVinci Resolve',
     description:
@@ -232,7 +263,7 @@ const REELS = [
   },
   {
     id: 'vid-10',
-    index: '12',
+    index: '13',
     title: '5 Years of FX120 — Hype Edit',
     tier: 'gold',
     tierLabel: 'GOLD',
@@ -244,6 +275,7 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/vid-10.jpg',
     videoUrl: '/videos/700/THARUN%20BRO%20001.mp4',
+    driveId: '1exNeAsoGPephVoN9JNxJxfgZimj8bw_M',
     role: 'Montage · Glow FX · Beat Sync',
     software: 'After Effects · Resolve',
     description:
@@ -251,7 +283,7 @@ const REELS = [
   },
   {
     id: 'vid-11',
-    index: '13',
+    index: '14',
     title: 'YourDentalCEO — NMC Guidelines',
     tier: 'gold',
     tierLabel: 'GOLD',
@@ -263,16 +295,17 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/vid-11.jpg',
     videoUrl: '/videos/700/YDC_NMC_V04.mp4',
+    driveId: '1krKAJfoAKz_fXo9Nyptvds2IRKSWW7DB',
     role: 'UI Framing · Search Hook',
     software: 'After Effects · Photoshop',
     description:
       'Clean branded Instagram post frame with an animated search-bar hook designed to boost saves and authority for healthcare leadership.'
   },
 
-  /* ── PREMIUM TIER (900 folder — 7 videos) ── */
+  /* ── PREMIUM TIER (Premium Shared folder — 7 videos) ── */
   {
     id: 'vid-12',
-    index: '14',
+    index: '15',
     title: 'Let Me Explain — Recipe Cut',
     tier: 'premium',
     tierLabel: 'PREMIUM',
@@ -284,6 +317,7 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/vid-12.jpg',
     videoUrl: '/videos/900/banana%20file%20new%20updated.mp4',
+    driveId: '1fGAFx5cCyXec9ueHU-XCVIJFd9w7Svse',
     role: 'Full Story Edit · Foley · Grade',
     software: 'DaVinci Resolve · After Effects',
     description:
@@ -291,7 +325,7 @@ const REELS = [
   },
   {
     id: 'vid-13',
-    index: '15',
+    index: '16',
     title: 'Brototype — Matplotlib Python',
     tier: 'premium',
     tierLabel: 'PREMIUM',
@@ -303,6 +337,7 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/vid-13.jpg',
     videoUrl: '/videos/900/BROTO%20FILE.mp4',
+    driveId: '1zZQc8rh-J5e-ln4r9BeDVRcd6H_KAPgW',
     role: 'Custom Motion · Masking · SFX',
     software: 'After Effects · Resolve',
     description:
@@ -310,7 +345,7 @@ const REELS = [
   },
   {
     id: 'vid-14',
-    index: '16',
+    index: '17',
     title: 'Camera & Creator Breakdown',
     tier: 'premium',
     tierLabel: 'PREMIUM',
@@ -322,6 +357,7 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/vid-14.jpg',
     videoUrl: '/videos/900/GANESH.mp4',
+    driveId: '1UY6KWIS6Bo7dlTZLE70oB3j5CP8ATNtF',
     role: 'Custom UI · Grading · Mix',
     software: 'After Effects · Resolve · PS',
     description:
@@ -329,7 +365,7 @@ const REELS = [
   },
   {
     id: 'vid-15',
-    index: '17',
+    index: '18',
     title: 'Decoding Pattassu List — Ep 1',
     tier: 'premium',
     tierLabel: 'PREMIUM',
@@ -341,6 +377,7 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/vid-15.jpg',
     videoUrl: '/videos/900/INVESTMENT.mp4',
+    driveId: '1eTgy-BSmON9suNDamY503hLAvDuJk2Zf',
     role: 'Episode Design · Sound · Grade',
     software: 'DaVinci Resolve · After Effects',
     description:
@@ -348,7 +385,7 @@ const REELS = [
   },
   {
     id: 'vid-16',
-    index: '18',
+    index: '19',
     title: 'Zinema Music — Experiment Cut',
     tier: 'premium',
     tierLabel: 'PREMIUM',
@@ -360,6 +397,7 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/vid-16.jpg',
     videoUrl: '/videos/900/MUSIC.mp4',
+    driveId: '1k0WQ7ptjCfnZu0KcjSAxzPU7hyuJj_hw',
     role: 'Depth Type · Sound · Grade',
     software: 'DaVinci Resolve · After Effects',
     description:
@@ -367,7 +405,7 @@ const REELS = [
   },
   {
     id: 'vid-17',
-    index: '19',
+    index: '20',
     title: 'Claude AI — Brand Launch Ad',
     tier: 'premium',
     tierLabel: 'PREMIUM',
@@ -379,6 +417,7 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/vid-17.jpg',
     videoUrl: '/videos/900/RICO%20OUT.mp4',
+    driveId: '1VvJqjOg-8bXjyG3QoIyjwigO-biKkkUM',
     role: 'Pure Motion Graphics · SFX',
     software: 'Adobe After Effects',
     description:
@@ -386,7 +425,7 @@ const REELS = [
   },
   {
     id: 'vid-18',
-    index: '20',
+    index: '21',
     title: 'Cinema Breakdown — 16:9 Feature',
     tier: 'premium',
     tierLabel: 'PREMIUM',
@@ -398,6 +437,7 @@ const REELS = [
     ratio: '16:9',
     thumb: 'assets/thumbs/vid-18.jpg',
     videoUrl: '/videos/900/STB%2003.mp4',
+    driveId: '17Z6u2hHYiGEVkKeV87TqJrp7jIe8vGxF',
     role: 'Long-Form Edit · Graphic Badges',
     software: 'DaVinci Resolve · After Effects',
     description:
@@ -824,6 +864,9 @@ const modalFallback = document.getElementById('modal-fallback');
 const modalFallbackThumb = document.getElementById('modal-fallback-thumb');
 const modalFallbackDrive = document.getElementById('modal-fallback-drive');
 const modalDriveBtn = document.getElementById('modal-drive-btn');
+const modalDriveBtnLabel = document.getElementById('modal-drive-btn-label');
+const modalPlayerDrive = document.getElementById('modal-player-drive');
+const modalPlayerDriveLabel = document.getElementById('modal-player-drive-label');
 const modalStage = document.getElementById('modal-stage');
 const modalSafeBtn = document.getElementById('modal-safe-btn');
 const modalSafeOverlay = document.getElementById('modal-safe-overlay');
@@ -855,6 +898,8 @@ function getLocalFileFallbackUrl(videoUrl) {
 
 function showDriveEmbedOrFallback(item) {
   modalVideo.pause();
+  modalVideo.removeAttribute('src');
+  modalVideo.load();
   modalVideo.hidden = true;
   if (item.driveId) {
     modalFallback.hidden = true;
@@ -884,6 +929,17 @@ function loadReelIntoModal(item) {
   const driveLink = getDirectDriveUrl(item);
   modalDriveBtn.href = driveLink;
   modalFallbackDrive.href = driveLink;
+  if (modalPlayerDrive) modalPlayerDrive.href = driveLink;
+  if (modalDriveBtnLabel) {
+    modalDriveBtnLabel.textContent = item.driveId
+      ? `Click Here — Video Link ↗`
+      : `Click Here — Drive Folder ↗`;
+  }
+  if (modalPlayerDriveLabel) {
+    modalPlayerDriveLabel.textContent = item.driveId
+      ? `Click Here — Video Link (${item.title})`
+      : 'Click Here — Open Drive Folder';
+  }
 
   modalStage.classList.toggle('is-landscape', item.ratio === '16:9' || item.ratio === '4:3');
 
@@ -903,29 +959,47 @@ function loadReelIntoModal(item) {
     <div><dt>CREATOR</dt><dd>Logesh S M</dd></div>
   `;
 
-  const isLocalServer =
-    window.location.protocol === 'http:' || window.location.protocol === 'https:';
   const isLocalhost =
     window.location.hostname === '127.0.0.1' || window.location.hostname === 'localhost';
 
   // Priority:
-  // 1) Localhost range server -> instant local MP4 streaming
-  // 2) Live hosted site with driveId -> embedded Google Drive video player
-  // 3) file:/// double-click -> try direct D:\ file, auto-fallback to Drive on error
-  if (isLocalServer && !isLocalhost && item.driveId) {
+  // 1) Localhost range server -> instant local MP4 streaming (when local file exists)
+  // 2) Live hosted site (GitHub Pages):
+  //    - If driveId exists -> embedded Google Drive video player
+  //    - Else if liveVideoUrl exists -> hosted MP4 asset
+  if (isLocalhost && item.videoUrl) {
+    modalVideo.hidden = false;
+    modalVideo.pause();
+    modalVideo.poster = item.thumb;
+    modalVideo.src = item.videoUrl;
+    modalVideo.play().catch(() => {});
+    return;
+  }
+
+  if (item.driveId) {
     showDriveEmbedOrFallback(item);
     return;
   }
 
-  modalVideo.hidden = false;
-  modalVideo.pause();
-  modalVideo.poster = item.thumb;
-  modalVideo.src =
-    window.location.protocol === 'file:'
-      ? getLocalFileFallbackUrl(item.videoUrl)
-      : item.videoUrl;
+  if (item.liveVideoUrl && window.location.protocol !== 'file:') {
+    modalVideo.hidden = false;
+    modalVideo.pause();
+    modalVideo.poster = item.thumb;
+    modalVideo.src = item.liveVideoUrl;
+    modalVideo.play().catch(() => {});
+    return;
+  }
 
-  modalVideo.play().catch(() => {});
+  if (window.location.protocol === 'file:' && item.videoUrl) {
+    modalVideo.hidden = false;
+    modalVideo.pause();
+    modalVideo.poster = item.thumb;
+    modalVideo.src = getLocalFileFallbackUrl(item.videoUrl);
+    modalVideo.play().catch(() => {});
+    return;
+  }
+
+  showDriveEmbedOrFallback(item);
 }
 
 function openModal(id) {
