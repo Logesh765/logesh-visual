@@ -31,7 +31,7 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/motion-001.jpg',
     videoUrl: '/videos-e/001.mp4',
-    liveVideoUrl: 'https://github.com/Logesh765/logesh-visual/releases/download/v1-motion/001.mp4',
+    liveVideoUrl: 'assets/videos/motion-01.mp4',
     role: 'Motion Graphics · Resolve Breakdown',
     software: 'DaVinci Resolve · After Effects',
     description:
@@ -51,7 +51,7 @@ const REELS = [
     ratio: '9:16',
     thumb: 'assets/thumbs/motion-002.jpg',
     videoUrl: '/videos-e/002.mp4',
-    liveVideoUrl: 'https://github.com/Logesh765/logesh-visual/releases/download/v1-motion/002.mp4',
+    liveVideoUrl: 'assets/videos/motion-02.mp4',
     role: 'UI Animation · Kinetic Graphics',
     software: 'DaVinci Resolve · After Effects',
     description:
@@ -88,7 +88,7 @@ const REELS = [
     price: '₹600',
     category: 'reels',
     categoryLabel: 'Creator Talk',
-    duration: '00:40',
+    duration: '01:22',
     resolution: '1080×1920',
     ratio: '9:16',
     thumb: 'assets/thumbs/vid-00-p04.jpg',
@@ -914,8 +914,27 @@ function showDriveEmbedOrFallback(item) {
   }
 }
 
+function playVideoWithMobileFallback() {
+  modalVideo.muted = false;
+  const p = modalVideo.play();
+  if (p && typeof p.catch === 'function') {
+    p.catch(() => {
+      modalVideo.muted = true;
+      modalVideo.play().then(() => {
+        showToast('TAP VIDEO FOR SOUND');
+      }).catch(() => {});
+    });
+  }
+}
+
 modalVideo.addEventListener('error', () => {
   if (!modal.hidden && currentItem) {
+    const fallbackSrc = `assets/videos/${currentItem.id}.mp4`;
+    if (!modalVideo.src.endsWith(fallbackSrc)) {
+      modalVideo.src = fallbackSrc;
+      playVideoWithMobileFallback();
+      return;
+    }
     showDriveEmbedOrFallback(currentItem);
   }
 });
@@ -961,45 +980,17 @@ function loadReelIntoModal(item) {
 
   const isLocalhost =
     window.location.hostname === '127.0.0.1' || window.location.hostname === 'localhost';
+  const compressedUrl = item.liveVideoUrl || `assets/videos/${item.id}.mp4`;
 
   // Priority:
-  // 1) Localhost range server -> instant local MP4 streaming (when local file exists)
-  // 2) Live hosted site (GitHub Pages):
-  //    - If driveId exists -> embedded Google Drive video player
-  //    - Else if liveVideoUrl exists -> hosted MP4 asset
-  if (isLocalhost && item.videoUrl) {
-    modalVideo.hidden = false;
-    modalVideo.pause();
-    modalVideo.poster = item.thumb;
-    modalVideo.src = item.videoUrl;
-    modalVideo.play().catch(() => {});
-    return;
-  }
-
-  if (item.driveId) {
-    showDriveEmbedOrFallback(item);
-    return;
-  }
-
-  if (item.liveVideoUrl && window.location.protocol !== 'file:') {
-    modalVideo.hidden = false;
-    modalVideo.pause();
-    modalVideo.poster = item.thumb;
-    modalVideo.src = item.liveVideoUrl;
-    modalVideo.play().catch(() => {});
-    return;
-  }
-
-  if (window.location.protocol === 'file:' && item.videoUrl) {
-    modalVideo.hidden = false;
-    modalVideo.pause();
-    modalVideo.poster = item.thumb;
-    modalVideo.src = getLocalFileFallbackUrl(item.videoUrl);
-    modalVideo.play().catch(() => {});
-    return;
-  }
-
-  showDriveEmbedOrFallback(item);
+  // 1) Localhost range server -> original full-res local MP4 stream (or compressed fallback)
+  // 2) Live hosted site (GitHub Pages) & file:// -> compressed mobile-optimized H.264 MP4
+  //    (native HTML5 <video> streams smoothly on iOS Safari, Android Chrome & desktop)
+  modalVideo.hidden = false;
+  modalVideo.pause();
+  modalVideo.poster = item.thumb;
+  modalVideo.src = isLocalhost && item.videoUrl ? item.videoUrl : compressedUrl;
+  playVideoWithMobileFallback();
 }
 
 function openModal(id) {
@@ -1229,7 +1220,10 @@ function initNleTimeline() {
     if (running) {
       pct = (pct + dt * 5.2) % 100; // ~19s full loop
     }
-    playhead.style.left = `calc(4rem + (100% - 5.25rem) * ${pct / 100})`;
+    const isNarrow = window.innerWidth <= 600;
+    const leftPad = isNarrow ? '2.75rem' : '4rem';
+    const rightPad = isNarrow ? '3.5rem' : '5.25rem';
+    playhead.style.left = `calc(${leftPad} + (100% - ${rightPad}) * ${pct / 100})`;
 
     const totalSec = (pct / 100) * 30;
     const sec = Math.floor(totalSec);

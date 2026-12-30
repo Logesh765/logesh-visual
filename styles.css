@@ -52,6 +52,9 @@ html {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
@@ -59,6 +62,15 @@ body {
   color: var(--fg);
   line-height: 1.55;
   overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+main,
+section,
+.site-footer {
+  max-width: 100%;
+  overflow-x: clip;
 }
 
 body.modal-open {
@@ -442,16 +454,25 @@ code {
   align-items: center;
 }
 
+.hero__grid > *,
+.about-grid > *,
+.contact-grid > *,
+.lab-grid > *,
+.modal__dialog > * {
+  min-width: 0;
+}
+
 .section-lead--tight {
   margin-top: 0.9rem;
 }
 
 .hero__title {
   margin-top: 1.25rem;
-  font-size: clamp(2.85rem, 6.2vw, 5.6rem);
+  font-size: clamp(2.15rem, 6.2vw, 5.6rem);
   line-height: 0.96;
   font-weight: 600;
   letter-spacing: -0.04em;
+  overflow-wrap: break-word;
 }
 
 .hero__subtitle {
@@ -749,6 +770,8 @@ code {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.75rem;
+  max-width: 100%;
+  min-width: 0;
 }
 
 .filter-tabs {
@@ -2545,10 +2568,11 @@ code {
 }
 
 .closing-banner__line {
-  font-size: clamp(1.85rem, 4.6vw, 4rem);
-  line-height: 1.04;
+  font-size: clamp(1.38rem, 4.4vw, 4rem);
+  line-height: 1.06;
   font-weight: 600;
   letter-spacing: -0.03em;
+  overflow-wrap: break-word;
 }
 
 .closing-banner__line em {
@@ -2654,6 +2678,17 @@ code {
   display: flex;
   align-items: center;
   gap: 1rem;
+  min-width: 0;
+  flex: 1 1 210px;
+}
+
+.contact-row__main > div {
+  min-width: 0;
+}
+
+.contact-row__value {
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .contact-row__icon {
@@ -3101,8 +3136,13 @@ code {
     text-align: left;
   }
 
+  .hero__stage {
+    width: 100%;
+  }
+
   .reel-stage-wrap {
     width: min(100%, 310px);
+    margin-inline: auto;
   }
 
   .site-nav {
@@ -3147,7 +3187,8 @@ code {
 
   .modal__dialog {
     grid-template-columns: 1fr;
-    max-width: 440px;
+    width: min(100%, 440px);
+    max-height: 92dvh;
   }
 
   .modal__player-col {
@@ -3156,7 +3197,15 @@ code {
   }
 
   .modal-player__stage {
-    max-height: 62svh;
+    width: min(100%, 280px);
+    margin-inline: auto;
+    aspect-ratio: 9 / 16;
+    max-height: none;
+  }
+
+  .modal-player__stage.is-landscape {
+    width: 100%;
+    aspect-ratio: 16 / 9;
   }
 
   .anatomy-segments,
@@ -3172,6 +3221,37 @@ code {
 @media (max-width: 600px) {
   .container {
     width: min(100% - 1.5rem, var(--container));
+  }
+
+  .site-header {
+    padding-inline: 0.9rem;
+  }
+
+  .section-title {
+    font-size: clamp(1.85rem, 8.2vw, 3rem);
+    overflow-wrap: break-word;
+  }
+
+  .nle-deck__bar {
+    padding: 0.75rem 0.9rem;
+  }
+
+  .nle-ruler {
+    padding: 0.4rem 0.75rem 0.4rem 2.75rem;
+    font-size: 0.54rem;
+  }
+
+  .nle-tracks {
+    padding: 0.6rem 0.75rem 0.8rem;
+  }
+
+  .nle-row {
+    grid-template-columns: 24px minmax(0, 1fr);
+    gap: 0.5rem;
+  }
+
+  .nle-playhead {
+    left: 2.75rem;
   }
 
   .reels-grid {
