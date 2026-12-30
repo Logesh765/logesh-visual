@@ -58,10 +58,52 @@ const REELS = [
       'Clean UI & app-screen motion graphics showcase transforming audio narration into interactive mobile animations.'
   },
 
+  /* ── PODCAST (New Volume E:\ — pod 1 & pod 2) ── */
+  {
+    id: 'pod-01',
+    index: '03',
+    title: 'Podcast Edit 01 — Winning Mindset',
+    tier: 'premium',
+    tierLabel: 'PODCAST',
+    price: '₹1,500',
+    category: 'podcast',
+    categoryLabel: 'Podcast Episode',
+    duration: '01:41',
+    resolution: '1920×1080',
+    ratio: '16:9',
+    thumb: 'assets/thumbs/pod-01.jpg',
+    videoUrl: '/videos-e/pod%201.mp4',
+    liveVideoUrl: 'assets/videos/pod-01.mp4',
+    role: 'Multi-Layer Type · Motion · Mix',
+    software: 'DaVinci Resolve · After Effects',
+    description:
+      'Dynamic widescreen podcast highlight featuring bold editorial grid typography, punchy pacing, and clean audio mastering.'
+  },
+  {
+    id: 'pod-02',
+    index: '04',
+    title: 'Podcast Edit 02 — Studio Conversation',
+    tier: 'premium',
+    tierLabel: 'PODCAST',
+    price: '₹1,500',
+    category: 'podcast',
+    categoryLabel: 'Podcast Episode',
+    duration: '01:16',
+    resolution: '1920×1080',
+    ratio: '16:9',
+    thumb: 'assets/thumbs/pod-02.jpg',
+    videoUrl: '/videos-e/pod%202.mp4',
+    liveVideoUrl: 'assets/videos/pod-02.mp4',
+    role: 'Story Edit · Color Grade · Audio',
+    software: 'DaVinci Resolve',
+    description:
+      'Warm studio sit-down podcast edit crafted with natural color grading, clean dialogue balance, and smooth narrative cuts.'
+  },
+
   /* ── BASIC TIER (Basic Shared folder — 4 videos) ── */
   {
     id: 'vid-01',
-    index: '03',
+    index: '05',
     title: 'Alcohol Awareness Reel',
     tier: 'basic',
     tierLabel: 'BASIC',
@@ -81,7 +123,7 @@ const REELS = [
   },
   {
     id: 'vid-p04',
-    index: '04',
+    index: '06',
     title: 'Studio Talking Reel — Project 04',
     tier: 'basic',
     tierLabel: 'BASIC',
@@ -101,7 +143,7 @@ const REELS = [
   },
   {
     id: 'vid-02',
-    index: '05',
+    index: '07',
     title: 'This or That — Dental Q&A',
     tier: 'basic',
     tierLabel: 'BASIC',
@@ -121,7 +163,7 @@ const REELS = [
   },
   {
     id: 'vid-03',
-    index: '06',
+    index: '08',
     title: 'Tooth Pain Explained',
     tier: 'basic',
     tierLabel: 'BASIC',
@@ -143,7 +185,7 @@ const REELS = [
   /* ── GOLD TIER (Gold Shared folder — 8 videos) ── */
   {
     id: 'vid-04',
-    index: '07',
+    index: '09',
     title: 'Studio Podcast Story (4K)',
     tier: 'gold',
     tierLabel: 'GOLD',
@@ -163,13 +205,13 @@ const REELS = [
   },
   {
     id: 'vid-05',
-    index: '08',
+    index: '10',
     title: 'Clinic Revenue Breakdown',
     tier: 'gold',
     tierLabel: 'GOLD',
     price: '₹900',
-    category: 'commercial',
-    categoryLabel: 'Brand Explainer',
+    category: 'reels',
+    categoryLabel: 'Business Explainer',
     duration: '00:50',
     resolution: '1080×1920',
     ratio: '9:16',
@@ -183,13 +225,13 @@ const REELS = [
   },
   {
     id: 'vid-06',
-    index: '09',
+    index: '11',
     title: 'Building an Authentic Burger Shop',
     tier: 'gold',
     tierLabel: 'GOLD',
     price: '₹900',
-    category: 'commercial',
-    categoryLabel: 'Brand Story',
+    category: 'reels',
+    categoryLabel: 'Food Brand Story',
     duration: '00:48',
     resolution: '2880×2160',
     ratio: '4:3',
@@ -203,7 +245,7 @@ const REELS = [
   },
   {
     id: 'vid-07',
-    index: '10',
+    index: '12',
     title: 'AI Jobs Takeover — IIT Patna',
     tier: 'gold',
     tierLabel: 'GOLD',
@@ -223,7 +265,7 @@ const REELS = [
   },
   {
     id: 'vid-08',
-    index: '11',
+    index: '13',
     title: '4 Things Breakdown Reel',
     tier: 'gold',
     tierLabel: 'GOLD',
@@ -243,13 +285,13 @@ const REELS = [
   },
   {
     id: 'vid-09',
-    index: '12',
+    index: '14',
     title: 'Ramraj Dhoti Campaign',
     tier: 'gold',
     tierLabel: 'GOLD',
     price: '₹900',
-    category: 'commercial',
-    categoryLabel: 'Lifestyle Brand',
+    category: 'editing',
+    categoryLabel: 'Lifestyle Campaign',
     duration: '01:28',
     resolution: '1080×1920',
     ratio: '9:16',
@@ -263,7 +305,7 @@ const REELS = [
   },
   {
     id: 'vid-10',
-    index: '13',
+    index: '15',
     title: '5 Years of FX120 — Hype Edit',
     tier: 'gold',
     tierLabel: 'GOLD',
@@ -283,7 +325,7 @@ const REELS = [
   },
   {
     id: 'vid-11',
-    index: '14',
+    index: '16',
     title: 'YourDentalCEO — NMC Guidelines',
     tier: 'gold',
     tierLabel: 'GOLD',
@@ -305,7 +347,7 @@ const REELS = [
   /* ── PREMIUM TIER (Premium Shared folder — 7 videos) ── */
   {
     id: 'vid-12',
-    index: '15',
+    index: '17',
     title: 'Let Me Explain — Recipe Cut',
     tier: 'premium',
     tierLabel: 'PREMIUM',
@@ -325,7 +367,7 @@ const REELS = [
   },
   {
     id: 'vid-13',
-    index: '16',
+    index: '18',
     title: 'Brototype — Matplotlib Python',
     tier: 'premium',
     tierLabel: 'PREMIUM',
@@ -345,7 +387,7 @@ const REELS = [
   },
   {
     id: 'vid-14',
-    index: '17',
+    index: '19',
     title: 'Camera & Creator Breakdown',
     tier: 'premium',
     tierLabel: 'PREMIUM',
@@ -365,13 +407,13 @@ const REELS = [
   },
   {
     id: 'vid-15',
-    index: '18',
+    index: '20',
     title: 'Decoding Pattassu List — Ep 1',
     tier: 'premium',
     tierLabel: 'PREMIUM',
     price: '₹1,500',
-    category: 'commercial',
-    categoryLabel: 'Series Brand',
+    category: 'editing',
+    categoryLabel: 'Series Premiere',
     duration: '01:22',
     resolution: '1080×1920',
     ratio: '9:16',
@@ -385,7 +427,7 @@ const REELS = [
   },
   {
     id: 'vid-16',
-    index: '19',
+    index: '21',
     title: 'Zinema Music — Experiment Cut',
     tier: 'premium',
     tierLabel: 'PREMIUM',
@@ -405,13 +447,13 @@ const REELS = [
   },
   {
     id: 'vid-17',
-    index: '20',
+    index: '22',
     title: 'Claude AI — Brand Launch Ad',
     tier: 'premium',
     tierLabel: 'PREMIUM',
     price: '₹1,500',
-    category: 'commercial',
-    categoryLabel: 'SaaS Brand Ad',
+    category: 'editing',
+    categoryLabel: 'SaaS Motion Ad',
     duration: '00:29',
     resolution: '1080×1920',
     ratio: '9:16',
@@ -425,7 +467,7 @@ const REELS = [
   },
   {
     id: 'vid-18',
-    index: '21',
+    index: '23',
     title: 'Cinema Breakdown — 16:9 Feature',
     tier: 'premium',
     tierLabel: 'PREMIUM',
@@ -535,12 +577,13 @@ function renderReels() {
     card.dataset.cursor = 'PLAY';
     card.setAttribute('aria-label', `Play ${reel.title} (${reel.tierLabel}, ${reel.duration})`);
 
+    const isWide = reel.ratio === '16:9';
     card.innerHTML = `
-      <div class="reel-card__frame">
+      <div class="reel-card__frame${isWide ? ' is-wide' : ''}">
         <img
           src="${reel.thumb}"
           alt="${reel.title}"
-          class="reel-card__poster"
+          class="reel-card__poster${isWide ? ' reel-card__poster--contain' : ''}"
           loading="lazy"
         />
         <div class="reel-card__scrim" aria-hidden="true"></div>

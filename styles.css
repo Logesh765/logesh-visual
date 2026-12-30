@@ -935,6 +935,11 @@ code {
   transition: transform 0.75s cubic-bezier(0.16, 1, 0.3, 1), filter 0.45s ease;
 }
 
+.reel-card__poster--contain {
+  object-fit: contain;
+  background: var(--bg);
+}
+
 .reel-card:hover .reel-card__poster,
 .reel-card:focus-visible .reel-card__poster {
   transform: scale(1.065);
