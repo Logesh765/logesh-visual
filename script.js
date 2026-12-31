@@ -522,41 +522,167 @@ const LAB_FRAMES = {
 };
 
 /* Interactive 5-Step Creative Process */
+const PROCESS_ORDER = ['discover', 'conceptualize', 'create', 'refine', 'deliver'];
+
 const PROCESS_PHASES = {
   discover: {
+    step: 1,
     index: '01 / DISCOVER',
     title: 'Understanding your brand, audience, goals, and creative vision.',
     desc:
       'Every project begins with clarity — aligning on what story you want to tell, who needs to watch it, and the exact outcome you are aiming for.',
-    tags: ['Brand Alignment', 'Audience Clarity', 'Creative Goals']
+    tags: ['Brand Alignment', 'Audience Clarity', 'Creative Goals'],
+    visual: `
+      <div class="pv-scene">
+        <div class="pv-discover__canvas">
+          <span class="pv-radar-ring pv-radar-ring--1"></span>
+          <span class="pv-radar-ring pv-radar-ring--2"></span>
+          <span class="pv-radar-ring pv-radar-ring--3"></span>
+          <span class="pv-radar-pulse"></span>
+          <span class="pv-radar-core">BRIEF</span>
+          <span class="pv-pill pv-pill--1">Audience</span>
+          <span class="pv-pill pv-pill--2">Brand Voice</span>
+          <span class="pv-pill pv-pill--3">Goal &amp; KPI</span>
+        </div>
+        <div class="pv-caption"><span>INPUT SCAN</span><span>STAGE 01 / 05</span></div>
+      </div>
+    `
   },
   conceptualize: {
+    step: 2,
     index: '02 / CONCEPTUALIZE',
     title: 'Developing ideas, visual concepts, and storytelling approaches.',
     desc:
       'Shaping hooks, pacing references, visual direction, and structural flow before a single timeline cut is locked.',
-    tags: ['Visual Concepts', 'Story Structure', 'Reference Direction']
+    tags: ['Visual Concepts', 'Story Structure', 'Reference Direction'],
+    visual: `
+      <div class="pv-scene">
+        <div class="pv-concept__row">
+          <div class="pv-frame pv-frame--1">
+            <span class="pv-frame__tag">HOOK</span>
+            <div class="pv-frame__wire"><span></span><span></span><span></span></div>
+            <span class="pv-frame__time">00–03s</span>
+          </div>
+          <span class="pv-flow-arrow">&rarr;</span>
+          <div class="pv-frame pv-frame--2">
+            <span class="pv-frame__tag">STORY</span>
+            <div class="pv-frame__wire"><span></span><span></span><span></span></div>
+            <span class="pv-frame__time">03–45s</span>
+          </div>
+          <span class="pv-flow-arrow">&rarr;</span>
+          <div class="pv-frame pv-frame--3">
+            <span class="pv-frame__tag">CTA</span>
+            <div class="pv-frame__wire"><span></span><span></span><span></span></div>
+            <span class="pv-frame__time">45–60s</span>
+          </div>
+        </div>
+        <div class="pv-caption"><span>STORYBOARD MAP</span><span>STAGE 02 / 05</span></div>
+      </div>
+    `
   },
   create: {
+    step: 3,
     index: '03 / CREATE',
     title: 'Bringing the concept to life through editing, animation, and sound design.',
     desc:
       'Combining sharp video editing, kinetic motion graphics, layered sound effects, and balanced music inside DaVinci Resolve and After Effects.',
-    tags: ['Video Editing', 'Motion Graphics', 'Sound Design']
+    tags: ['Video Editing', 'Motion Graphics', 'Sound Design'],
+    visual: `
+      <div class="pv-scene">
+        <div class="pv-create__board">
+          <span class="pv-playhead"></span>
+          <div class="pv-track">
+            <span class="pv-track__id">V2</span>
+            <div class="pv-track__lane">
+              <span class="pv-clip pv-clip--solid" style="left:8%;width:28%;">TITLE_FX</span>
+              <span class="pv-clip" style="left:48%;width:32%;">MOTION_UI</span>
+              <span class="pv-kf" style="left:64%;"></span>
+            </div>
+          </div>
+          <div class="pv-track">
+            <span class="pv-track__id">V1</span>
+            <div class="pv-track__lane">
+              <span class="pv-clip" style="left:0%;width:38%;">A_CAM_CUT</span>
+              <span class="pv-clip pv-clip--solid" style="left:40%;width:34%;">B_ROLL_SEQ</span>
+              <span class="pv-clip" style="left:76%;width:24%;">OUTRO</span>
+            </div>
+          </div>
+          <div class="pv-track">
+            <span class="pv-track__id">A1</span>
+            <div class="pv-track__lane">
+              <span class="pv-clip" style="left:0%;width:100%;">MUSIC_BED + WHOOSH_SFX</span>
+            </div>
+          </div>
+        </div>
+        <div class="pv-caption"><span>MULTI-TRACK BUILD</span><span>STAGE 03 / 05</span></div>
+      </div>
+    `
   },
   refine: {
+    step: 4,
     index: '04 / REFINE',
     title: 'Perfecting every detail to ensure quality, consistency, and visual impact.',
     desc:
       'Dialing in timing trims, typography alignment, platform safe zones, color contrast, and audio transitions frame by frame.',
-    tags: ['Color Polish', 'Safe-Zone Check', 'Frame-Level Detail']
+    tags: ['Color Polish', 'Safe-Zone Check', 'Frame-Level Detail'],
+    visual: `
+      <div class="pv-scene">
+        <div class="pv-refine__grid">
+          <div class="pv-wheel">
+            <span class="pv-wheel__ring"></span>
+            <span class="pv-wheel__dot pv-wheel__dot--1"></span>
+            <span class="pv-wheel__dot pv-wheel__dot--2"></span>
+            <span class="pv-wheel__dot pv-wheel__dot--3"></span>
+          </div>
+          <div class="pv-faders">
+            <div class="pv-fader pv-fader--1">
+              <div class="pv-fader__head"><span>CONTRAST</span><span>LOG &rarr; 709</span></div>
+              <div class="pv-fader__bar"><span class="pv-fader__fill"></span></div>
+            </div>
+            <div class="pv-fader pv-fader--2">
+              <div class="pv-fader__head"><span>AUDIO MIX</span><span>-14 LUFS</span></div>
+              <div class="pv-fader__bar"><span class="pv-fader__fill"></span></div>
+            </div>
+            <div class="pv-fader pv-fader--3">
+              <div class="pv-fader__head"><span>SAFE ZONE</span><span>9:16 OK</span></div>
+              <div class="pv-fader__bar"><span class="pv-fader__fill"></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="pv-caption"><span>RESOLVE FINISHING</span><span>STAGE 04 / 05</span></div>
+      </div>
+    `
   },
   deliver: {
+    step: 5,
     index: '05 / DELIVER',
     title: 'Delivering polished, professional, and platform-ready content.',
     desc:
       'Exported specifically for Instagram Reels, YouTube Shorts, ads, or web showcases so your visual story looks crisp everywhere it lands.',
-    tags: ['Platform Ready', 'Crisp Exports', 'Consistent Quality']
+    tags: ['Platform Ready', 'Crisp Exports', 'Consistent Quality'],
+    visual: `
+      <div class="pv-scene">
+        <div class="pv-deliver__grid">
+          <div class="pv-export-card">
+            <div class="pv-export-card__box pv-export-card__box--916">9:16</div>
+            <span class="pv-export-card__label">REELS</span>
+            <span class="pv-export-card__check">&check;</span>
+          </div>
+          <div class="pv-export-card">
+            <div class="pv-export-card__box pv-export-card__box--169">16:9</div>
+            <span class="pv-export-card__label">PODCAST</span>
+            <span class="pv-export-card__check">&check;</span>
+          </div>
+          <div class="pv-export-card">
+            <div class="pv-export-card__box pv-export-card__box--4k">4K</div>
+            <span class="pv-export-card__label">MASTER</span>
+            <span class="pv-export-card__check">&check;</span>
+          </div>
+        </div>
+        <div class="pv-render-bar"><div class="pv-render-bar__fill"></div></div>
+        <div class="pv-caption"><span>RENDER COMPLETE</span><span>STAGE 05 / 05</span></div>
+      </div>
+    `
   }
 };
 
@@ -880,26 +1006,64 @@ lookButtons.forEach((btn) => {
 });
 
 /* --------------------------------------------------------------------------
-   8. Interactive 5-Step Creative Process Tabs
+   8. Interactive 5-Step Graphical Creative Process Pipeline
    -------------------------------------------------------------------------- */
-const segments = document.querySelectorAll('.segment');
-segments.forEach((seg) => {
-  seg.addEventListener('click', () => {
-    const phase = PROCESS_PHASES[seg.dataset.phase];
-    if (!phase) return;
-    segments.forEach((s) => {
-      const active = s === seg;
-      s.classList.toggle('is-active', active);
-      s.setAttribute('aria-selected', String(active));
-    });
-    document.getElementById('phase-index').textContent = phase.index;
-    document.getElementById('phase-title').textContent = phase.title;
-    document.getElementById('phase-desc').textContent = phase.desc;
-    document.getElementById('phase-tags').innerHTML = phase.tags
-      .map((t) => `<span>${t}</span>`)
-      .join('');
+const segments = Array.from(document.querySelectorAll('.segment'));
+const processFlowFill = document.getElementById('process-flow-fill');
+const processVisual = document.getElementById('process-visual');
+const processPrevBtn = document.getElementById('process-prev');
+const processNextBtn = document.getElementById('process-next');
+let activePhaseKey = 'discover';
+
+function renderProcessPhase(key) {
+  const phase = PROCESS_PHASES[key];
+  if (!phase) return;
+  activePhaseKey = key;
+
+  segments.forEach((s) => {
+    const stepNum = Number(s.dataset.step) || 0;
+    const active = s.dataset.phase === key;
+    s.classList.toggle('is-active', active);
+    s.classList.toggle('is-done', stepNum <= phase.step);
+    s.setAttribute('aria-selected', String(active));
   });
+
+  if (processFlowFill) {
+    const fillMap = { 1: '6%', 2: '25%', 3: '50%', 4: '75%', 5: '100%' };
+    processFlowFill.style.width = fillMap[phase.step] || '20%';
+  }
+
+  document.getElementById('phase-index').textContent = phase.index;
+  document.getElementById('phase-title').textContent = phase.title;
+  document.getElementById('phase-desc').textContent = phase.desc;
+  document.getElementById('phase-tags').innerHTML = phase.tags
+    .map((t) => `<span>${t}</span>`)
+    .join('');
+
+  if (processVisual) {
+    processVisual.innerHTML = phase.visual;
+  }
+}
+
+segments.forEach((seg) => {
+  seg.addEventListener('click', () => renderProcessPhase(seg.dataset.phase));
 });
+
+if (processPrevBtn) {
+  processPrevBtn.addEventListener('click', () => {
+    const idx = PROCESS_ORDER.indexOf(activePhaseKey);
+    const nextIdx = (idx - 1 + PROCESS_ORDER.length) % PROCESS_ORDER.length;
+    renderProcessPhase(PROCESS_ORDER[nextIdx]);
+  });
+}
+
+if (processNextBtn) {
+  processNextBtn.addEventListener('click', () => {
+    const idx = PROCESS_ORDER.indexOf(activePhaseKey);
+    const nextIdx = (idx + 1) % PROCESS_ORDER.length;
+    renderProcessPhase(PROCESS_ORDER[nextIdx]);
+  });
+}
 
 /* --------------------------------------------------------------------------
    9. Real Video Screening Room Modal
@@ -1329,7 +1493,7 @@ function initReveals() {
     el.classList.remove('reveal');
   });
 
-  const els = document.querySelectorAll('.reveal');
+  const els = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-zoom, .reveal-clip');
   if (reducedMotion || !('IntersectionObserver' in window)) {
     els.forEach((el) => el.classList.add('is-visible'));
     return;
@@ -1345,7 +1509,8 @@ function initReveals() {
           const delayMs = parseFloat(target.style.getPropertyValue('--stagger')) || 0;
           setTimeout(() => {
             target.style.removeProperty('--stagger');
-          }, delayMs + 800);
+            target.dataset.revealed = '1';
+          }, delayMs + 920);
         }
       });
     },
@@ -1357,21 +1522,122 @@ function initReveals() {
 function initScrollParallax() {
   if (reducedMotion) return;
   const heroStage = document.querySelector('.hero__stage');
+  const heroCopy = document.querySelector('.hero__copy');
   const nleDeck = document.querySelector('.nle-deck');
+  const labFrame = document.querySelector('.lab-frame-col');
+  const labCopy = document.querySelector('.lab-copy');
+  const workflowRail = document.querySelector('.workflow-rail');
+  const processBoard = document.querySelector('.process-board');
+  const slateCard = document.querySelector('.slate-card');
+  const addonsStrip = document.querySelector('.addons-strip');
+  const closingBanner = document.querySelector('.closing-banner__line');
+  const ambientTools = Array.from(document.querySelectorAll('.ambient-tool'));
+  const navLinks = Array.from(document.querySelectorAll('.nav-link[href^="#"]'));
+  const trackedSections = navLinks
+    .map((link) => ({
+      link,
+      section: document.querySelector(link.getAttribute('href'))
+    }))
+    .filter((entry) => entry.section);
+
   let ticking = false;
+
+  const isSettled = (el) =>
+    el &&
+    (el.dataset.revealed === '1' ||
+      (!el.classList.contains('reveal') &&
+        !el.classList.contains('reveal-left') &&
+        !el.classList.contains('reveal-right') &&
+        !el.classList.contains('reveal-zoom') &&
+        !el.classList.contains('reveal-clip')));
+
+  const getOffset = (el) => {
+    const rect = el.getBoundingClientRect();
+    const raw = (rect.top + rect.height / 2 - window.innerHeight / 2) / window.innerHeight;
+    return Math.max(-1.2, Math.min(1.2, raw));
+  };
 
   const update = () => {
     ticking = false;
     const y = window.scrollY;
-    if (heroStage && y < 900) {
-      heroStage.style.transform = `translate3d(0, ${Math.min(28, y * 0.04)}px, 0)`;
+    const maxY = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+
+    // 1. Ambient editing-tool icons drift & slowly rotate smoothly on every scroll pixel
+    for (let i = 0; i < ambientTools.length; i += 1) {
+      const tool = ambientTools[i];
+      const rot = parseFloat(tool.dataset.rot) || 0.015;
+      const dy = Math.sin(y * 0.0018 + i * 1.37) * 58;
+      const dx = Math.cos(y * 0.0013 + i * 0.92) * 24;
+      const deg = Math.sin(y * 0.001 + i * 0.7) * 18 + y * rot * 0.45;
+      tool.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0) rotate(${deg.toFixed(2)}deg)`;
     }
-    if (nleDeck) {
-      const rect = nleDeck.getBoundingClientRect();
-      const centerOffset = (rect.top + rect.height / 2 - window.innerHeight / 2) / window.innerHeight;
-      const clamped = Math.max(-1, Math.min(1, centerOffset));
-      nleDeck.style.transform = `translate3d(0, ${clamped * -10}px, 0)`;
+
+    // 2. Hero depth separation
+    if (isSettled(heroStage) && y < 1000) {
+      heroStage.style.transform = `translate3d(0, ${(y * 0.06).toFixed(1)}px, 0)`;
     }
+    if (heroCopy && y < 1000) {
+      heroCopy.style.transform = `translate3d(0, ${(y * -0.022).toFixed(1)}px, 0)`;
+    }
+
+    // 3. DaVinci NLE deck perspective flatten & parallax
+    if (isSettled(nleDeck)) {
+      const c = getOffset(nleDeck);
+      const tiltX = Math.max(-6, Math.min(6, c * 4.5));
+      nleDeck.style.transform = `perspective(1100px) rotateX(${tiltX.toFixed(2)}deg) translate3d(0, ${(c * -14).toFixed(1)}px, 0)`;
+    }
+
+    // 4. Pricing add-ons subtle horizontal glide
+    if (isSettled(addonsStrip)) {
+      const c = getOffset(addonsStrip);
+      addonsStrip.style.transform = `translate3d(0, ${(c * -10).toFixed(1)}px, 0)`;
+    }
+
+    // 5. Before/After Lab opposing drift
+    if (isSettled(labFrame)) {
+      const c = getOffset(labFrame);
+      labFrame.style.transform = `translate3d(0, ${(c * -18).toFixed(1)}px, 0)`;
+    }
+    if (isSettled(labCopy)) {
+      const c = getOffset(labCopy);
+      labCopy.style.transform = `translate3d(0, ${(c * 14).toFixed(1)}px, 0)`;
+    }
+
+    // 6. Services workflow rail shift
+    if (isSettled(workflowRail)) {
+      const c = getOffset(workflowRail);
+      workflowRail.style.transform = `translate3d(${(c * 16).toFixed(1)}px, 0, 0)`;
+    }
+
+    // 7. Creative Process board gentle parallax
+    if (isSettled(processBoard)) {
+      const c = getOffset(processBoard);
+      processBoard.style.transform = `translate3d(0, ${(c * -10).toFixed(1)}px, 0)`;
+    }
+
+    // 8. About cinema slate straightening micro-tilt
+    if (isSettled(slateCard)) {
+      const c = getOffset(slateCard);
+      slateCard.style.transform = `translate3d(0, ${(c * -16).toFixed(1)}px, 0) rotate(${(c * -1.4).toFixed(2)}deg)`;
+    }
+
+    // 9. Closing banner subtle zoom as user approaches bottom
+    if (closingBanner) {
+      const ratio = Math.min(1, y / maxY);
+      const scale = 0.94 + ratio * 0.08;
+      closingBanner.style.transform = `scale(${scale.toFixed(3)})`;
+    }
+
+    // 10. Active navigation underline tracking
+    let activeLink = null;
+    const midY = y + window.innerHeight * 0.34;
+    for (let i = 0; i < trackedSections.length; i += 1) {
+      const { link, section } = trackedSections[i];
+      if (section.offsetTop <= midY) {
+        activeLink = link;
+      }
+    }
+    navLinks.forEach((l) => l.classList.toggle('is-current', l === activeLink));
   };
 
   window.addEventListener(
@@ -1384,6 +1650,8 @@ function initScrollParallax() {
     },
     { passive: true }
   );
+
+  requestAnimationFrame(update);
 }
 
 /* --------------------------------------------------------------------------
@@ -1424,6 +1692,7 @@ function initTypingAnimation() {
 
 document.addEventListener('DOMContentLoaded', () => {
   renderReels();
+  renderProcessPhase('discover');
   initNleTimeline();
   initScrollParallax();
   initTypingAnimation();

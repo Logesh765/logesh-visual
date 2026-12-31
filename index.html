@@ -24,6 +24,103 @@
   <!-- Subtle tactile monochrome 35mm grain -->
   <div class="film-grain" aria-hidden="true"></div>
 
+  <!-- Ambient animated video-editing tool icons in the background (strict 2-color wireframe) -->
+  <div class="ambient-tools" id="ambient-tools" aria-hidden="true">
+    <!-- 01: Razor / Scissors Cut -->
+    <div class="ambient-tool ambient-tool--1" data-speed="-0.14" data-rot="0.025">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+        <circle cx="6" cy="6" r="3" />
+        <circle cx="6" cy="18" r="3" />
+        <path d="M20 4L8.12 15.88M14.47 14.48L20 20M8.12 8.12L12 12" stroke-linecap="round" />
+      </svg>
+    </div>
+    <!-- 02: DaVinci 3-Node Color Wheel -->
+    <div class="ambient-tool ambient-tool--2" data-speed="0.11" data-rot="-0.032">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+        <circle cx="12" cy="12" r="9.5" stroke-dasharray="2.5 2.5" />
+        <circle cx="12" cy="8.2" r="2.6" />
+        <circle cx="8.6" cy="14.2" r="2.6" />
+        <circle cx="15.4" cy="14.2" r="2.6" />
+      </svg>
+    </div>
+    <!-- 03: Film Strip -->
+    <div class="ambient-tool ambient-tool--3" data-speed="-0.09" data-rot="0.018">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+        <rect x="2.5" y="4" width="19" height="16" rx="2" />
+        <path d="M7 4v16M17 4v16M2.5 9h4.5M2.5 15h4.5M17 9h4.5M17 15h4.5" stroke-linecap="round" />
+      </svg>
+    </div>
+    <!-- 04: Clapperboard -->
+    <div class="ambient-tool ambient-tool--4" data-speed="0.16" data-rot="-0.02">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M3 10h18v9a2 2 0 01-2 2H5a2 2 0 01-2-2v-9z" />
+        <path d="M3 10l1.2-5 15.6 1.8-.9 3.2M8 5.6l1.5 4.4M13.5 6.2L15 10" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </div>
+    <!-- 05: Keyframe Diamond -->
+    <div class="ambient-tool ambient-tool--5" data-speed="-0.18" data-rot="0.04">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M12 3l9 9-9 9-9-9z" stroke-linejoin="round" />
+        <path d="M12 7.5L16.5 12 12 16.5 7.5 12z" stroke-linejoin="round" />
+        <circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none" />
+      </svg>
+    </div>
+    <!-- 06: Timeline & Playhead -->
+    <div class="ambient-tool ambient-tool--6" data-speed="0.12" data-rot="0.012">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M12 2.5v19M9.5 2.5h5L12 6z" stroke-linecap="round" stroke-linejoin="round" />
+        <rect x="2.5" y="9" width="7" height="3.5" rx="0.8" />
+        <rect x="14.5" y="9" width="7" height="3.5" rx="0.8" />
+        <rect x="4.5" y="14.5" width="15" height="3.5" rx="0.8" />
+      </svg>
+    </div>
+    <!-- 07: Audio Waveform -->
+    <div class="ambient-tool ambient-tool--7" data-speed="-0.13" data-rot="-0.016">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35">
+        <path d="M3 12v0M6.5 8.5v7M10 5v14M13.5 9v6M17 6.5v11M20.5 10v4" stroke-linecap="round" />
+      </svg>
+    </div>
+    <!-- 08: Camera Lens Aperture -->
+    <div class="ambient-tool ambient-tool--8" data-speed="0.15" data-rot="0.036">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+        <circle cx="12" cy="12" r="9.5" />
+        <path d="M14.31 8l5.74 9.94M9.69 8h11.48M7.38 12l5.74-9.94M9.69 16L3.95 6.06M14.31 16H2.83M16.62 12l-5.74 9.94" />
+      </svg>
+    </div>
+    <!-- 09: Crop / Safe-Zone Crosshair -->
+    <div class="ambient-tool ambient-tool--9" data-speed="-0.1" data-rot="-0.022">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5M9 12h6M12 9v6" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </div>
+    <!-- 10: Pen / Bezier Path -->
+    <div class="ambient-tool ambient-tool--10" data-speed="0.13" data-rot="0.028">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M4 19c4-11 12-11 16 0" stroke-linecap="round" />
+        <circle cx="12" cy="9.5" r="2" />
+        <path d="M5 9.5h5M14 9.5h5" stroke-linecap="round" />
+        <circle cx="4" cy="9.5" r="1.2" fill="currentColor" stroke="none" />
+        <circle cx="20" cy="9.5" r="1.2" fill="currentColor" stroke="none" />
+      </svg>
+    </div>
+    <!-- 11: Play Ring -->
+    <div class="ambient-tool ambient-tool--11" data-speed="-0.15" data-rot="-0.025">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M10 8.5l6 3.5-6 3.5v-7z" stroke-linejoin="round" />
+      </svg>
+    </div>
+    <!-- 12: Grading Sliders -->
+    <div class="ambient-tool ambient-tool--12" data-speed="0.1" data-rot="-0.015">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" />
+        <circle cx="9" cy="6" r="2" fill="currentColor" />
+        <circle cx="15" cy="12" r="2" fill="currentColor" />
+        <circle cx="11" cy="18" r="2" fill="currentColor" />
+      </svg>
+    </div>
+  </div>
+
   <!-- Magnetic pointer pill for reel cards (desktop only) -->
   <div class="reel-cursor" id="reel-cursor" aria-hidden="true">
     <span id="reel-cursor-label">PLAY</span>
@@ -126,7 +223,7 @@
         </div>
 
         <!-- Featured Profile Frame (from D:\bike\logesh profile.png) -->
-        <div class="hero__stage reveal">
+        <div class="hero__stage reveal-zoom">
           <div class="reel-stage-wrap" id="hero-tilt">
             <div class="stage-meta stage-meta--top">
               <span>LOGESH S M</span>
@@ -192,7 +289,7 @@
     <!-- DaVinci Resolve Live Timeline Edits Animation -->
     <section class="nle-section" aria-label="DaVinci Resolve timeline edit preview">
       <div class="container">
-        <div class="nle-deck reveal">
+        <div class="nle-deck reveal-clip">
           <div class="nle-deck__bar">
             <div class="nle-deck__left">
               <span class="pulse-dot" aria-hidden="true"></span>
@@ -274,7 +371,7 @@
     <!-- Selected Works: All 18 Real Videos -->
     <section class="section reels-section" id="works">
       <div class="container">
-        <div class="section-head reveal">
+        <div class="section-head reveal-left">
           <div>
             <p class="eyebrow">01 &mdash; SELECTED WORKS (23 VIDEOS)</p>
             <h2 class="section-title">Creativity in<br /><em>Every Frame.</em></h2>
@@ -320,7 +417,7 @@
     <!-- NEW: Pricing Section (Basic / Gold / Premium — Current Market Rates INR) -->
     <section class="section pricing-section" id="pricing">
       <div class="container">
-        <div class="section-head reveal">
+        <div class="section-head reveal-right">
           <div>
             <p class="eyebrow">02 &mdash; PRICING PACKAGES</p>
             <h2 class="section-title">Project Packages</h2>
@@ -518,7 +615,7 @@
     <section class="section lab-section" id="lab">
       <div class="container">
         <div class="lab-grid">
-          <div class="lab-frame-col reveal">
+          <div class="lab-frame-col reveal-left">
             <div
               class="compare-reel"
               id="compare-reel"
@@ -581,7 +678,7 @@
             </div>
           </div>
 
-          <div class="lab-copy reveal">
+          <div class="lab-copy reveal-right">
             <p class="eyebrow">03 &mdash; BEFORE &amp; AFTER EDITING</p>
             <h2 class="section-title">Graded for<br /><em>visual impact.</em></h2>
             <p class="lab-text">
@@ -635,7 +732,7 @@
     <!-- What I Do: Minimal 3D Animated Icon Workflow -->
     <section class="section services-section" id="services">
       <div class="container">
-        <div class="section-head reveal">
+        <div class="section-head reveal-left">
           <div>
             <p class="eyebrow">04 &mdash; WHAT I DO</p>
             <h2 class="section-title">My Creative<br /><em>Services.</em></h2>
@@ -781,95 +878,125 @@
       </div>
     </section>
 
-    <!-- My Creative Process: 5-Step Interactive Pipeline -->
+    <!-- My Creative Process: Graphical 5-Stage Visual Pipeline -->
     <section class="section process-section" id="process">
       <div class="container">
-        <div class="section-head reveal">
+        <div class="section-head reveal-right">
           <div>
             <p class="eyebrow">05 &mdash; MY CREATIVE PROCESS</p>
             <h2 class="section-title">From Concept<br /><em>to Creation.</em></h2>
           </div>
           <p class="section-lead">
-            Select any stage along the workflow timeline to see how raw ideas turn into
-            polished, platform-ready visual stories.
+            Follow the visual production map &mdash; tap any node to inspect how an idea
+            transforms step by step into a final, platform-ready video.
           </p>
         </div>
 
-        <div class="anatomy-board reveal">
-          <div class="anatomy-ruler" aria-hidden="true">
-            <span>01 DISCOVER</span>
-            <span>02 CONCEPTUALIZE</span>
-            <span>03 CREATE</span>
-            <span>04 REFINE</span>
-            <span>05 DELIVER</span>
+        <div class="process-board reveal-clip">
+          <!-- Visual Connected Node Pipeline -->
+          <div class="process-pipeline">
+            <div class="process-track" aria-hidden="true">
+              <div class="process-track__fill" id="process-flow-fill"></div>
+            </div>
+
+            <div class="anatomy-segments anatomy-segments--five process-nodes" role="tablist" aria-label="Creative process stages">
+              <button type="button" class="segment process-node is-active" role="tab" aria-selected="true" data-phase="discover" data-step="1">
+                <span class="process-node__orb" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <circle cx="11" cy="11" r="6" />
+                    <path d="M16 16l4 4" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <span class="process-node__meta">
+                  <span class="segment__tc">01</span>
+                  <span class="segment__name">Discover</span>
+                  <span class="process-node__sub">Brief &amp; Goals</span>
+                </span>
+              </button>
+
+              <button type="button" class="segment process-node" role="tab" aria-selected="false" data-phase="conceptualize" data-step="2">
+                <span class="process-node__orb" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.7.5 1.1 1.3 1.2 2.1h4.6c.1-.8.5-1.6 1.2-2.1A6 6 0 0012 3z" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="process-node__meta">
+                  <span class="segment__tc">02</span>
+                  <span class="segment__name">Conceptualize</span>
+                  <span class="process-node__sub">Hook &amp; Flow</span>
+                </span>
+              </button>
+
+              <button type="button" class="segment process-node" role="tab" aria-selected="false" data-phase="create" data-step="3">
+                <span class="process-node__orb" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="M10 9.5l5 2.5-5 2.5v-5z" fill="currentColor" stroke="none" />
+                  </svg>
+                </span>
+                <span class="process-node__meta">
+                  <span class="segment__tc">03</span>
+                  <span class="segment__name">Create</span>
+                  <span class="process-node__sub">Cut &amp; Motion</span>
+                </span>
+              </button>
+
+              <button type="button" class="segment process-node" role="tab" aria-selected="false" data-phase="refine" data-step="4">
+                <span class="process-node__orb" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <path d="M4 7h10M18 7h2M4 17h4M12 17h8M4 12h16" stroke-linecap="round" />
+                    <circle cx="16" cy="7" r="2" />
+                    <circle cx="10" cy="17" r="2" />
+                  </svg>
+                </span>
+                <span class="process-node__meta">
+                  <span class="segment__tc">04</span>
+                  <span class="segment__name">Refine</span>
+                  <span class="process-node__sub">Grade &amp; Mix</span>
+                </span>
+              </button>
+
+              <button type="button" class="segment process-node" role="tab" aria-selected="false" data-phase="deliver" data-step="5">
+                <span class="process-node__orb" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <path d="M21 3L10 14M21 3l-6 18-5-7-7-5 18-6z" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="process-node__meta">
+                  <span class="segment__tc">05</span>
+                  <span class="segment__name">Deliver</span>
+                  <span class="process-node__sub">Export &amp; Ship</span>
+                </span>
+              </button>
+            </div>
           </div>
 
-          <div class="anatomy-segments anatomy-segments--five" role="tablist" aria-label="Creative process steps">
-            <button type="button" class="segment is-active" role="tab" aria-selected="true" data-phase="discover">
-              <span class="segment__head">
-                <span class="segment__tc">STEP 01</span>
-                <svg class="segment__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-                  <circle cx="11" cy="11" r="6.5" />
-                  <path d="M16 16l4.5 4.5" stroke-linecap="round" />
-                </svg>
-              </span>
-              <span class="segment__name">Discover</span>
-            </button>
-            <button type="button" class="segment" role="tab" aria-selected="false" data-phase="conceptualize">
-              <span class="segment__head">
-                <span class="segment__tc">STEP 02</span>
-                <svg class="segment__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-                  <path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.7.5 1.1 1.3 1.2 2.1h4.6c.1-.8.5-1.6 1.2-2.1A6 6 0 0012 3z" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </span>
-              <span class="segment__name">Conceptualize</span>
-            </button>
-            <button type="button" class="segment" role="tab" aria-selected="false" data-phase="create">
-              <span class="segment__head">
-                <span class="segment__tc">STEP 03</span>
-                <svg class="segment__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-                  <rect x="3" y="5" width="18" height="14" rx="2" />
-                  <path d="M10 9.5l5 2.5-5 2.5v-5z" fill="currentColor" stroke="none" />
-                </svg>
-              </span>
-              <span class="segment__name">Create</span>
-            </button>
-            <button type="button" class="segment" role="tab" aria-selected="false" data-phase="refine">
-              <span class="segment__head">
-                <span class="segment__tc">STEP 04</span>
-                <svg class="segment__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-                  <path d="M4 7h10M18 7h2M4 17h4M12 17h8M4 12h16" stroke-linecap="round" />
-                  <circle cx="16" cy="7" r="2" />
-                  <circle cx="10" cy="17" r="2" />
-                </svg>
-              </span>
-              <span class="segment__name">Refine</span>
-            </button>
-            <button type="button" class="segment" role="tab" aria-selected="false" data-phase="deliver">
-              <span class="segment__head">
-                <span class="segment__tc">STEP 05</span>
-                <svg class="segment__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-                  <path d="M21 3L10 14M21 3l-6 18-5-7-7-5 18-6z" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </span>
-              <span class="segment__name">Deliver</span>
-            </button>
-          </div>
+          <!-- Split Graphical Stage: Copy Left + Live Animated Mini Diagram Right -->
+          <div class="process-stage" id="anatomy-detail" role="tabpanel">
+            <div class="process-stage__copy">
+              <div class="process-stage__top">
+                <span class="anatomy-detail__index" id="phase-index">01 / DISCOVER</span>
+                <div class="process-stepper" aria-label="Step controls">
+                  <button type="button" class="stepper-btn" id="process-prev" aria-label="Previous step">&larr;</button>
+                  <button type="button" class="stepper-btn" id="process-next" aria-label="Next step">&rarr;</button>
+                </div>
+              </div>
+              <h3 class="anatomy-detail__title" id="phase-title">
+                Understanding your brand, audience, goals, and creative vision.
+              </h3>
+              <p class="anatomy-detail__desc" id="phase-desc">
+                Every project begins with clarity &mdash; aligning on what story you want to
+                tell, who needs to watch it, and the exact outcome you are aiming for.
+              </p>
+              <div class="anatomy-detail__tags" id="phase-tags">
+                <span>Brand Alignment</span>
+                <span>Audience Clarity</span>
+                <span>Creative Goals</span>
+              </div>
+            </div>
 
-          <div class="anatomy-detail" id="anatomy-detail" role="tabpanel">
-            <span class="anatomy-detail__index" id="phase-index">01 / DISCOVER</span>
-            <h3 class="anatomy-detail__title" id="phase-title">
-              Understanding your brand, audience, goals, and creative vision.
-            </h3>
-            <p class="anatomy-detail__desc" id="phase-desc">
-              Every project begins with clarity &mdash; aligning on what story you want to
-              tell, who needs to watch it, and the exact platform outcome you&rsquo;re
-              aiming for.
-            </p>
-            <div class="anatomy-detail__tags" id="phase-tags">
-              <span>Brand Alignment</span>
-              <span>Audience Clarity</span>
-              <span>Creative Goals</span>
+            <div class="process-visual" id="process-visual" aria-label="Interactive visual diagram for selected creative process step">
+              <!-- Initial Discover Diagram injected/updated dynamically by script.js -->
             </div>
           </div>
         </div>
@@ -880,7 +1007,7 @@
     <section class="section about-section" id="about">
       <div class="container">
         <div class="about-grid">
-          <div class="slate-card reveal" aria-label="Logesh S M technical slate">
+          <div class="slate-card reveal-left" aria-label="Logesh S M technical slate">
             <div class="slate-clapper" aria-hidden="true"></div>
             <div class="slate-body">
               <div class="slate-row slate-row--head">
@@ -921,7 +1048,7 @@
             </div>
           </div>
 
-          <div class="about-copy reveal">
+          <div class="about-copy reveal-right">
             <p class="eyebrow">06 &mdash; ABOUT ME</p>
             <h2 class="section-title">Creativity Meets<br /><em>Storytelling.</em></h2>
             <p class="about-text">
@@ -991,7 +1118,7 @@
     <!-- Let's Connect -->
     <section class="section contact-section" id="contact">
       <div class="container contact-grid">
-        <div class="contact-info reveal">
+        <div class="contact-info reveal-left">
           <p class="eyebrow">07 &mdash; LET&rsquo;S CONNECT</p>
           <h2 class="section-title">Have an Idea?<br /><em>Let&rsquo;s Make It Visual.</em></h2>
           <p class="contact-text">
@@ -1081,7 +1208,7 @@
           </div>
         </div>
 
-        <form class="brief-form reveal" id="inquiry-form" novalidate>
+        <form class="brief-form reveal-right" id="inquiry-form" novalidate>
           <div class="form-row">
             <label class="field">
               <span class="field__label">Name</span>
@@ -1154,7 +1281,7 @@
         </form>
       </div>
 
-      <div class="container closing-banner reveal">
+      <div class="container closing-banner reveal-zoom">
         <p class="closing-banner__line">LET&rsquo;S CREATE SOMETHING <em>EXTRAORDINARY.</em></p>
       </div>
     </section>
