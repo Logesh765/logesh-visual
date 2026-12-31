@@ -463,7 +463,9 @@ code {
   align-items: center;
   padding-top: calc(var(--header-h) + 2.5rem);
   padding-bottom: clamp(3rem, 6vh, 4.75rem);
-  background: radial-gradient(ellipse at 74% 48%, var(--fg-06) 0%, transparent 48%);
+  background:
+    radial-gradient(ellipse at 74% 48%, var(--fg-06) 0%, transparent 48%),
+    var(--bg);
 }
 
 .hero__grid {
@@ -1896,7 +1898,7 @@ code {
 .nle-section {
   padding-block: clamp(2.5rem, 5vw, 4rem);
   border-bottom: 1px solid var(--fg-12);
-  background: transparent;
+  background: var(--bg);
 }
 
 .nle-deck {
@@ -2233,7 +2235,7 @@ code {
    ========================================================================== */
 .pricing-section {
   border-top: 1px solid var(--fg-12);
-  background: transparent;
+  background: var(--bg);
 }
 
 .billing-toggle {
@@ -2861,55 +2863,6 @@ code {
   transform: translate3d(0, 0, 0);
   clip-path: inset(0 0 0% 0 round 16px);
 }
-
-/* ==========================================================================
-   Ambient Background Video-Editing Tool Icons (Strict 2-Color Wireframe)
-   ========================================================================== */
-.ambient-tools {
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  overflow: hidden;
-  color: var(--fg);
-}
-
-.ambient-tool {
-  position: absolute;
-  left: var(--tx, 10%);
-  top: var(--ty, 10%);
-  width: var(--size, 52px);
-  height: var(--size, 52px);
-  opacity: var(--op, 0.075);
-  will-change: transform;
-  transform: translate3d(0, 0, 0);
-}
-
-.ambient-tool svg {
-  width: 100%;
-  height: 100%;
-  display: block;
-  animation: ambient-drift var(--dur, 16s) ease-in-out var(--delay, 0s) infinite alternate;
-}
-
-@keyframes ambient-drift {
-  0%   { transform: translate3d(-6px, -8px, 0) rotate(-7deg) scale(0.95); }
-  50%  { transform: translate3d(8px, 5px, 0) rotate(6deg) scale(1.04); }
-  100% { transform: translate3d(-4px, 12px, 0) rotate(12deg) scale(0.98); }
-}
-
-.ambient-tool--1  { --tx: 3%;  --ty: 13%; --size: 62px; --op: 0.085; --dur: 17s; --delay: -2s; }
-.ambient-tool--2  { --tx: 43%; --ty: 10%; --size: 76px; --op: 0.065; --dur: 22s; --delay: -6s; }
-.ambient-tool--3  { --tx: 88%; --ty: 15%; --size: 68px; --op: 0.08;  --dur: 19s; --delay: -4s; }
-.ambient-tool--4  { --tx: 6%;  --ty: 44%; --size: 58px; --op: 0.07;  --dur: 16s; --delay: -8s; }
-.ambient-tool--5  { --tx: 91%; --ty: 42%; --size: 54px; --op: 0.085; --dur: 15s; --delay: -1s; }
-.ambient-tool--6  { --tx: 26%; --ty: 33%; --size: 70px; --op: 0.055; --dur: 23s; --delay: -10s; }
-.ambient-tool--7  { --tx: 72%; --ty: 29%; --size: 64px; --op: 0.07;  --dur: 18s; --delay: -3s; }
-.ambient-tool--8  { --tx: 13%; --ty: 74%; --size: 74px; --op: 0.07;  --dur: 24s; --delay: -5s; }
-.ambient-tool--9  { --tx: 83%; --ty: 72%; --size: 60px; --op: 0.075; --dur: 17s; --delay: -9s; }
-.ambient-tool--10 { --tx: 38%; --ty: 82%; --size: 62px; --op: 0.058; --dur: 21s; --delay: -7s; }
-.ambient-tool--11 { --tx: 62%; --ty: 64%; --size: 66px; --op: 0.06;  --dur: 20s; --delay: -11s; }
-.ambient-tool--12 { --tx: 92%; --ty: 88%; --size: 56px; --op: 0.075; --dur: 16s; --delay: -4s; }
 
 /* ==========================================================================
    Section 05 — Graphical 5-Stage Creative Process Pipeline
@@ -4595,17 +4548,6 @@ code {
   .services-workflow,
   .pv-refine__grid {
     grid-template-columns: 1fr;
-  }
-
-  .ambient-tool--2,
-  .ambient-tool--6,
-  .ambient-tool--10,
-  .ambient-tool--11 {
-    display: none;
-  }
-
-  .ambient-tool {
-    opacity: calc(var(--op, 0.06) * 0.78);
   }
 
   .pv-concept__row {

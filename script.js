@@ -1531,7 +1531,6 @@ function initScrollParallax() {
   const slateCard = document.querySelector('.slate-card');
   const addonsStrip = document.querySelector('.addons-strip');
   const closingBanner = document.querySelector('.closing-banner__line');
-  const ambientTools = Array.from(document.querySelectorAll('.ambient-tool'));
   const navLinks = Array.from(document.querySelectorAll('.nav-link[href^="#"]'));
   const trackedSections = navLinks
     .map((link) => ({
@@ -1562,17 +1561,7 @@ function initScrollParallax() {
     const y = window.scrollY;
     const maxY = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
 
-    // 1. Ambient editing-tool icons drift & slowly rotate smoothly on every scroll pixel
-    for (let i = 0; i < ambientTools.length; i += 1) {
-      const tool = ambientTools[i];
-      const rot = parseFloat(tool.dataset.rot) || 0.015;
-      const dy = Math.sin(y * 0.0018 + i * 1.37) * 58;
-      const dx = Math.cos(y * 0.0013 + i * 0.92) * 24;
-      const deg = Math.sin(y * 0.001 + i * 0.7) * 18 + y * rot * 0.45;
-      tool.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0) rotate(${deg.toFixed(2)}deg)`;
-    }
-
-    // 2. Hero depth separation
+    // 1. Hero depth separation
     if (isSettled(heroStage) && y < 1000) {
       heroStage.style.transform = `translate3d(0, ${(y * 0.06).toFixed(1)}px, 0)`;
     }
@@ -1580,20 +1569,20 @@ function initScrollParallax() {
       heroCopy.style.transform = `translate3d(0, ${(y * -0.022).toFixed(1)}px, 0)`;
     }
 
-    // 3. DaVinci NLE deck perspective flatten & parallax
+    // 2. DaVinci NLE deck perspective flatten & parallax
     if (isSettled(nleDeck)) {
       const c = getOffset(nleDeck);
       const tiltX = Math.max(-6, Math.min(6, c * 4.5));
       nleDeck.style.transform = `perspective(1100px) rotateX(${tiltX.toFixed(2)}deg) translate3d(0, ${(c * -14).toFixed(1)}px, 0)`;
     }
 
-    // 4. Pricing add-ons subtle horizontal glide
+    // 3. Pricing add-ons subtle horizontal glide
     if (isSettled(addonsStrip)) {
       const c = getOffset(addonsStrip);
       addonsStrip.style.transform = `translate3d(0, ${(c * -10).toFixed(1)}px, 0)`;
     }
 
-    // 5. Before/After Lab opposing drift
+    // 4. Before/After Lab opposing drift
     if (isSettled(labFrame)) {
       const c = getOffset(labFrame);
       labFrame.style.transform = `translate3d(0, ${(c * -18).toFixed(1)}px, 0)`;
@@ -1603,32 +1592,32 @@ function initScrollParallax() {
       labCopy.style.transform = `translate3d(0, ${(c * 14).toFixed(1)}px, 0)`;
     }
 
-    // 6. Services workflow rail shift
+    // 5. Services workflow rail shift
     if (isSettled(workflowRail)) {
       const c = getOffset(workflowRail);
       workflowRail.style.transform = `translate3d(${(c * 16).toFixed(1)}px, 0, 0)`;
     }
 
-    // 7. Creative Process board gentle parallax
+    // 6. Creative Process board gentle parallax
     if (isSettled(processBoard)) {
       const c = getOffset(processBoard);
       processBoard.style.transform = `translate3d(0, ${(c * -10).toFixed(1)}px, 0)`;
     }
 
-    // 8. About cinema slate straightening micro-tilt
+    // 7. About cinema slate straightening micro-tilt
     if (isSettled(slateCard)) {
       const c = getOffset(slateCard);
       slateCard.style.transform = `translate3d(0, ${(c * -16).toFixed(1)}px, 0) rotate(${(c * -1.4).toFixed(2)}deg)`;
     }
 
-    // 9. Closing banner subtle zoom as user approaches bottom
+    // 8. Closing banner subtle zoom as user approaches bottom
     if (closingBanner) {
       const ratio = Math.min(1, y / maxY);
       const scale = 0.94 + ratio * 0.08;
       closingBanner.style.transform = `scale(${scale.toFixed(3)})`;
     }
 
-    // 10. Active navigation underline tracking
+    // 9. Active navigation underline tracking
     let activeLink = null;
     const midY = y + window.innerHeight * 0.34;
     for (let i = 0; i < trackedSections.length; i += 1) {
