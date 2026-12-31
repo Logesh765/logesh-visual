@@ -2809,12 +2809,11 @@ code {
   transform: translateY(0) scale(1);
 }
 
-/* Directional Scroll Reveal Variants */
+/* Directional Scroll Reveal Variants (zero clip-path so tall sections never hide) */
 .reveal-left,
 .reveal-right,
-.reveal-zoom,
-.reveal-clip {
-  will-change: opacity, transform, clip-path;
+.reveal-zoom {
+  will-change: opacity, transform;
 }
 
 .reveal-left {
@@ -2841,27 +2840,11 @@ code {
     transform 0.85s cubic-bezier(0.16, 1, 0.3, 1) var(--stagger, 0ms);
 }
 
-.reveal-clip {
-  opacity: 0;
-  transform: translateY(22px);
-  clip-path: inset(0 0 100% 0 round 16px);
-  transition:
-    opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1) var(--stagger, 0ms),
-    transform 0.85s cubic-bezier(0.16, 1, 0.3, 1) var(--stagger, 0ms),
-    clip-path 0.9s cubic-bezier(0.22, 1, 0.36, 1) var(--stagger, 0ms);
-}
-
 .reveal-left.is-visible,
 .reveal-right.is-visible,
 .reveal-zoom.is-visible {
   opacity: 1;
   transform: translate3d(0, 0, 0) scale(1);
-}
-
-.reveal-clip.is-visible {
-  opacity: 1;
-  transform: translate3d(0, 0, 0);
-  clip-path: inset(0 0 0% 0 round 16px);
 }
 
 /* ==========================================================================
@@ -2871,9 +2854,7 @@ code {
   border: 1px solid var(--fg-18);
   border-radius: 18px;
   padding: clamp(1.35rem, 3.2vw, 2.35rem);
-  background: rgba(10, 10, 10, 0.72);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  background: var(--fg-03);
 }
 
 .process-pipeline {
@@ -4596,10 +4577,8 @@ code {
   .reveal,
   .reveal-left,
   .reveal-right,
-  .reveal-zoom,
-  .reveal-clip {
+  .reveal-zoom {
     opacity: 1;
     transform: none;
-    clip-path: none;
   }
 }

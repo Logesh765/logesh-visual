@@ -1493,30 +1493,54 @@ function initReveals() {
     el.classList.remove('reveal');
   });
 
-  const els = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-zoom, .reveal-clip');
+  const els = Array.from(document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-zoom'));
   if (reducedMotion || !('IntersectionObserver' in window)) {
-    els.forEach((el) => el.classList.add('is-visible'));
+    els.forEach((el) => {
+      el.classList.add('is-visible');
+      el.dataset.revealed = '1';
+    });
     return;
   }
+
+  const revealEl = (target) => {
+    if (target.classList.contains('is-visible')) return;
+    target.classList.add('is-visible');
+    const delayMs = parseFloat(target.style.getPropertyValue('--stagger')) || 0;
+    setTimeout(() => {
+      target.style.removeProperty('--stagger');
+      target.dataset.revealed = '1';
+    }, delayMs + 920);
+  };
+
   const io = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          const target = entry.target;
-          target.classList.add('is-visible');
-          io.unobserve(target);
-          // Clear stagger delay after entrance so hover interactions feel instant
-          const delayMs = parseFloat(target.style.getPropertyValue('--stagger')) || 0;
-          setTimeout(() => {
-            target.style.removeProperty('--stagger');
-            target.dataset.revealed = '1';
-          }, delayMs + 920);
+          revealEl(entry.target);
+          io.unobserve(entry.target);
         }
       });
     },
-    { threshold: 0.06, rootMargin: '0px 0px -24px 0px' }
+    { threshold: 0.01, rootMargin: '0px 0px 60px 0px' }
   );
   els.forEach((el) => io.observe(el));
+
+  // Safety sweep: ensure elements already in or above the viewport never stay hidden
+  const sweep = () => {
+    const vh = window.innerHeight || 800;
+    for (let i = 0; i < els.length; i += 1) {
+      const el = els[i];
+      if (!el.classList.contains('is-visible')) {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < vh + 80) {
+          revealEl(el);
+          io.unobserve(el);
+        }
+      }
+    }
+  };
+  sweep();
+  window.addEventListener('scroll', sweep, { passive: true });
 }
 
 function initScrollParallax() {
@@ -1547,8 +1571,7 @@ function initScrollParallax() {
       (!el.classList.contains('reveal') &&
         !el.classList.contains('reveal-left') &&
         !el.classList.contains('reveal-right') &&
-        !el.classList.contains('reveal-zoom') &&
-        !el.classList.contains('reveal-clip')));
+        !el.classList.contains('reveal-zoom')));
 
   const getOffset = (el) => {
     const rect = el.getBoundingClientRect();
